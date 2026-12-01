@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- HTTP Anti-Cache Headers -->
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<!-- LINE 內嵌瀏覽器極速逃脫機制 -->
+<script>
+    (function() {
+        try {
+            var ua = (navigator.userAgent || '').toLowerCase();
+            if (ua.indexOf('line') > -1 && window.location.search.indexOf('openExternalBrowser=1') === -1) {
+                var sep = window.location.href.indexOf('?') > -1 ? '&' : '?';
+                window.location.href = window.location.href + sep + 'openExternalBrowser=1';
+            }
+        } catch(e) {}
+    })();
+</script>
+<title>陳李美玉 女士 羅東 6 間日照中心評估與家庭討論總表</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 10mm 11mm 10mm 11mm;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', sans-serif;
+    color: #1e293b;
+    background: #f1f5f9;
+    line-height: 1.65;
+    font-size: 16.5px;
+    margin: 0;
+    padding: 20px 14px;
+  }
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 32px 36px;
+    border-radius: 12px;
+    box-shadow: 0 6px 22px rgba(15, 23, 42, 0.07);
+    border: 1px solid #e2e8f0;
+  }
+  .top-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .nav-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15.5px;
+    cursor: pointer;
+    border: none;
+  }
+  .btn-back { background: #1a5276; color: #ffffff !important; }
+  .btn-print { background: #0f766e; color: #ffffff !important; }
+  .header {
+    border-bottom: 3px solid #0f766e;
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: 24px;
+    color: #0f766e;
+    margin: 0 0 8px 0;
+    line-height: 1.35;
+  }
+  .subtitle {
+    font-size: 15px;
+    color: #475569;
+  }
+  .profile-banner {
+    background: #f0fdfa;
+    border-left: 5px solid #0d9488;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-top: 14px;
+    font-size: 15.5px;
+    line-height: 1.65;
+  }
+  .section-title {
+    font-size: 19px;
+    font-weight: 800;
+    color: #0f766e;
+    background: #f0fdfa;
+    border-left: 5px solid #0f766e;
+    padding: 9px 14px;
+    margin: 26px 0 14px 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .section-title.warn {
+    color: #9a3412;
+    background: #fff7ed;
+    border-left-color: #ea580c;
+  }
+  .warn-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .warn-card {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 8px;
+    padding: 13px 15px;
+    font-size: 15px;
+  }
+  .warn-card strong {
+    display: block;
+    color: #9a3412;
+    margin-bottom: 5px;
+    font-size: 16px;
+  }
+  .center-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(410px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+  .center-card {
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 18px 20px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+  }
+  .center-card.priority {
+    border-color: #0d9488;
+    background: #fcfefd;
+    box-shadow: 0 4px 12px rgba(13, 148, 136, 0.08);
+  }
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    border-bottom: 1px dashed #cbd5e1;
+    padding-bottom: 10px;
+  }
+  .card-name {
+    font-size: 19px;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0;
+  }
+  .card-sub {
+    font-size: 14px;
+    color: #64748b;
+    margin-top: 3px;
+  }
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tag {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .tag-small { background: #dcfce7; color: #166534; }
+  .tag-pure { background: #dbeafe; color: #1e40af; }
+  .tag-mixed { background: #f1f5f9; color: #334155; }
+  .tag-full { background: #fef3c7; color: #92400e; }
+  .tag-near { background: #ccfbf1; color: #115e59; }
+  .tag-large { background: #fee2e2; color: #991b1b; }
+  .contact-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    padding: 10px 12px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .contact-box a {
+    color: #0369a1;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .call-time {
+    display: inline-block;
+    background: #fef08a;
+    color: #854d0e;
+    font-weight: 800;
+    padding: 1px 7px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  .pros-cons {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .pros-cons .pro { color: #065f46; margin-bottom: 6px; }
+  .pros-cons .con { color: #9a3412; }
+  .status-bar {
+    margin-top: auto;
+    padding-top: 8px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #334155;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 18px;
+    font-size: 15px;
+  }
+  th {
+    background: #1e293b;
+    color: #ffffff;
+    padding: 10px 10px;
+    text-align: left;
+    border: 1px solid #cbd5e1;
+  }
+  td {
+    padding: 9px 10px;
+    border: 1px solid #cbd5e1;
+    vertical-align: middle;
+  }
+  tr:nth-child(even) td { background: #f8fafc; }
+  .checklist-box {
+    background: #eff6ff;
+    border: 1.5px solid #93c5fd;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 18px;
+    font-size: 15.5px;
+    line-height: 1.75;
+  }
+  .checklist-box ol {
+    margin: 8px 0 0 0;
+    padding-left: 22px;
+  }
+  .tip-box {
+    background: #fefce8;
+    border-left: 5px solid #eab308;
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 18px;
+    font-size: 15.5px;
+  }
+  .footer {
+    text-align: right;
+    font-size: 13.5px;
+    color: #64748b;
+    border-top: 1px dashed #cbd5e1;
+    padding-top: 12px;
+    margin-top: 22px;
+  }
+
+  /* LINE 導引彈窗 */
+  .line-guide-modal {
+    position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+    background: rgba(15, 23, 42, 0.88);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    z-index: 99999; color: #f8fafc;
+    display: flex; align-items: center; justify-content: center; padding: 1.5rem;
+  }
+  .line-guide-modal.hidden { display: none; }
+  .line-guide-card {
+    background: #0f172a; border: 1.5px solid #2dd4bf; border-radius: 18px;
+    padding: 1.8rem 1.5rem; max-width: 420px; width: 100%; text-align: center;
+  }
+  .line-guide-icon { font-size: 2.4rem; margin-bottom: 0.5rem; }
+  .line-guide-title { color: #2dd4bf; font-size: 1.3rem; font-weight: 800; margin-bottom: 1rem; }
+  .line-guide-steps {
+    font-size: 0.96rem; line-height: 1.75; text-align: left;
+    background: rgba(30, 41, 59, 0.85); padding: 1rem 1.15rem; border-radius: 12px;
+    border: 1px dashed rgba(45, 212, 191, 0.45); margin-bottom: 1.3rem;
+  }
+  .highlight-badge {
+    display: inline-block; background: rgba(45, 212, 191, 0.2); color: #5eead4;
+    padding: 0.1rem 0.45rem; border-radius: 6px; font-weight: 700;
+  }
+  .highlight-text { color: #34d399; font-weight: 700; }
+  .btn-guide-close {
+    background: #0d9488; border: none; color: #ffffff; font-weight: 700;
+    font-size: 1rem; padding: 0.75rem 1.5rem; border-radius: 9999px; cursor: pointer; width: 100%;
+  }
+
+  @media (max-width: 720px) {
+    .container { padding: 18px 14px; }
+    .center-grid { grid-template-columns: 1fr; }
+    .nav-btn { width: 100%; text-align: center; }
+    table { font-size: 13.5px; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; font-size: 11.5px; }
+    .container { max-width: 100%; padding: 0; box-shadow: none; border: none; }
+    .top-nav, .line-guide-modal { display: none !important; }
+    .center-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .center-card, .warn-card, .checklist-box, table { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- LINE 內嵌瀏覽器跳出導引彈窗 -->
+<div id="lineGuideModal" class="line-guide-modal hidden">
+  <div class="line-guide-card">
+    <div class="line-guide-icon">🌐</div>
+    <div class="line-guide-title">建議在外部瀏覽器中開啟</div>
+    <div class="line-guide-steps">
+      為確保看到最新更新的日照訪查紀錄並方便直接撥打電話：<br><br>
+      <div><strong>1. 點擊右上角或右下角的</strong> <span class="highlight-badge">[ ⋮ ]</span> 或 <span class="highlight-badge">[ ⋯ ]</span></div>
+      <div><strong>2. 點選</strong> <span class="highlight-text">「在預設瀏覽器中開啟」</span> 或 <span class="highlight-text">「以 Safari 開啟」</span></div>
+    </div>
+    <button class="btn-guide-close" onclick="document.getElementById('lineGuideModal').classList.add('hidden')">我知道了，繼續瀏覽</button>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="top-nav">
+    <a href="mom-report.html?v=20261201" class="nav-btn btn-back">📋 返回：媽媽阿茲海默標靶新藥雙軌評估報告</a>
+    <button class="nav-btn btn-print" onclick="window.print()">🖨️ 列印／存成 PDF 帶去參觀比較</button>
+  </div>
+
+  <div class="header">
+    <h1>陳李美玉 女士 羅東 6 間日照中心評估與家庭討論總表</h1>
+    <div class="subtitle">雙軌護腦專案（標靶新藥 ＋ 長期日照高頻刺激）｜ 持續維護版 ｜ 更新日期：2026年12月01日</div>
+    <div class="profile-banner">
+      <strong>媽媽關鍵評估條件：</strong>78 歲、輕度阿茲海默失智（<code>CDR = 1.0</code>、<code>MMSE = 16</code>）、深部白質病變 <code>Fazekas = 2</code>；住家位於<strong>羅東公正路 317 巷附近</strong>。能自己走路自理、過去非常能幹，目前屬於<strong>「淡漠／啟動障礙（Apathy）」</strong>（個性客氣安靜、不主動找事與排程）。<br>
+      <strong>核心選校原則：</strong><strong>（1）小規模或有明確分組</strong>（避免安靜長輩被晾在角落）＋ <strong>（2）有能對話的輕度同溫層</strong> ＋ <strong>（3）離家近、接送摩擦力低</strong>。
+    </div>
+  </div>
+
+  <!-- 單元一：去濾鏡防踩雷提醒 -->
+  <div class="section-title warn">⚠️ 家庭討論共識：看日照中心別只看裝潢，先避開這 4 個真實地雷</div>
+  <div class="warn-grid">
+    <div class="warn-card">
+      <strong>1. 同儕程度落差導致排斥</strong>
+      以前很能幹的輕度媽媽，若看到現場多數人坐輪椅或重度無法對話，很容易反彈「我又沒那麼慘、不要去」。
+    </div>
+    <div class="warn-card">
+      <strong>2. 安靜乖巧最容易被晾在角落</strong>
+      照服員常忙於顧失能或躁動長輩；40 人以上大場若無細分組，不吵不鬧的媽媽極易坐著發呆一整天。
+    </div>
+    <div class="warn-card">
+      <strong>3. 真實活動強度常低於想像</strong>
+      扣掉吃飯與午睡 1.5 到 2 小時，真正動腦與體能往往不到 1.5 小時；要看課表是否只有坐姿甩手。
+    </div>
+    <div class="warn-card">
+      <strong>4. 熱門小場額滿，切忌乾等</strong>
+      需先打 <strong>1966</strong> 申請長照等級（CMS 2 級以上）；建議「優先卡位排隊＋同步找空位銜接」雙線進行。
+    </div>
+  </div>
+
+  <!-- 單元二：6 間日照中心詳細卡片 -->
+  <div class="section-title">🏫 羅東 6 間日照中心詳細評估與聯絡窗口（可直接點擊撥號）</div>
+  <div class="center-grid">
+
+    <!-- 1. 瑪利亞 -->
+    <div class="center-card priority">
+      <div class="card-head">
+        <div>
+          <h3 class="card-name">1. 瑪利亞日間照顧中心</h3>
+          <div class="card-sub">天主教靈醫修女會 ｜ 北成路一段 19 號（孔子廟對面）</div>
+        </div>
+      </div>
+      <div class="tag-row">
+        <span class="tag tag-near">📍 就在家旁邊！</span>
+        <span class="tag tag-small">20 人（最小規模）</span>
+        <span class="tag tag-mixed">混合型</span>
+        <span class="tag tag-full">目前額滿・可預約評估</span>
+      </div>
+      <div class="contact-box">
+        <strong>聯絡窗口：</strong><a href="tel:039512060">03-951-2060</a> 找 <strong>蕭小姐</strong><br>
+        <strong>預約通話時段：</strong><span class="call-time">13:30 至 14:00</span>
+      </div>
+      <div class="pros-cons">
+        <div class="pro"><strong>✅ 核心優勢：</strong>就在公正路住家旁（孔子廟對面），接送與突發應變最省力；20 人最小規模＋口碑環境佳，安靜長輩不易被忽略。</div>
+        <div class="con"><strong>⚠️ 實地必查：</strong>目前額滿須先預約評估排候補；因鄰近住宿型老人長照中心，須確認現場「能走路聊天的輕度長輩比例」夠不夠高。</div>
+      </div>
+      <div class="status-bar">📌 狀態：優先卡位！待於 13:30 至 14:00 致電蕭小姐預約參觀評估</div>
+    </div>
+
+    <!-- 2. 聖母樂智 -->
+    <div class="center-card priority">
+      <div class="card-head">
+        <div>
+          <h3 class="card-name">2. 聖母醫院「樂智」日照</h3>
+          <div class="card-sub">馬仁光紀念大樓 7 樓 ｜ 中正南路 160 號</div>
+        </div>
+      </div>
+      <div class="tag-row">
+        <span class="tag tag-pure">🧠 純失智專責（照服比 1:6）</span>
+        <span class="tag tag-small">30 人</span>
+      </div>
+      <div class="contact-box">
+        <strong>聯絡窗口：</strong><a href="tel:039544106">03-9544106</a> 轉 <strong>8753、8754</strong>（<strong>陳依婷 護理師</strong>）<br>
+        <strong>特色：</strong>只收確診失智症長輩，具醫院醫療後盾
+      </div>
+      <div class="pros-cons">
+        <div class="pro"><strong>✅ 核心優勢：</strong>法定照服比最高，最懂引導淡漠型失智長輩（烹飪分工、園藝、懷舊治療），最能勾起媽媽過去能幹的成就感。</div>
+        <div class="con"><strong>⚠️ 實地必查：</strong>口碑高最容易滿床要排候補；須確認現場中度以上比例會不會太高，以及 7 樓醫院環境媽媽是否排斥。</div>
+      </div>
+      <div class="status-bar">📌 狀態：優先卡位！待致電詢問候補時間並與 1F 樂活約同日參觀</div>
+    </div>
+
+    <!-- 3. 聖母樂活 -->
+    <div class="center-card">
+      <div class="card-head">
+        <div>
+          <h3 class="card-name">3. 聖母醫院「樂活」日照</h3>
+          <div class="card-sub">馬仁光紀念大樓 1 樓 ｜ 中正南路 160 號</div>
+        </div>
+      </div>
+      <div class="tag-row">
+        <span class="tag tag-mixed">1 樓出入便利</span>
+        <span class="tag tag-small">30 人</span>
+        <span class="tag tag-mixed">失能＋失智混合型</span>
+      </div>
+      <div class="contact-box">
+        <strong>聯絡窗口：</strong><a href="tel:039544106">03-9544106</a> 分機 <strong>8121</strong>（<strong>蔡美玲 護理長</strong>）<br>
+        <strong>特色：</strong>主打「自立支援、零約束、復能」，鄰近輔具中心
+      </div>
+      <div class="pros-cons">
+        <div class="pro"><strong>✅ 核心優勢：</strong>1 樓空間開放感佳；可能有較多頭腦清醒、僅身體較弱的亞健康長輩，對輕度失智長輩自尊心衝擊較小。</div>
+        <div class="con"><strong>⚠️ 實地必查：</strong>坐輪椅失能者比例可能偏高；照服比（約 1:8 至 1:10）低於樂智，須看老師有沒有餘力主動帶動安靜的媽媽。</div>
+      </div>
+      <div class="status-bar">📌 狀態：待致電與 7F 樂智安排同日上午一次參觀比較</div>
+    </div>
+
+    <!-- 4. 老福泰 -->
+    <div class="center-card priority">
+      <div class="card-head">
+        <div>
+          <h3 class="card-name">4. 老福泰日照（純精路 4 樓）</h3>
+          <div class="card-sub">老康泰集團同棟 4 樓 ｜ 純精路三段 266 號 4 樓</div>
+        </div>
+      </div>
+      <div class="tag-row">
+        <span class="tag tag-near">📍 離公正路極近</span>
+        <span class="tag tag-small">22 人（同集團最小！）</span>
+        <span class="tag tag-mixed">混合型</span>
+      </div>
+      <div class="contact-box">
+        <strong>統一聯絡窗口：</strong><a href="tel:0952911493">0952-911-493</a>（<strong>主任</strong>）<br>
+        <strong>策略：</strong>一通電話可請主任同時評估老福泰、老康泰、老吉泰三家空位
+      </div>
+      <div class="pros-cons">
+        <div class="pro"><strong>✅ 核心優勢：</strong>離家非常近，且規模僅 22 人（老康泰的一半），空間單純、人際壓力低，淡漠長輩較不易被忽略。</div>
+        <div class="con"><strong>⚠️ 實地必查：</strong>位於 4 樓需搭電梯；須直接問主任目前 4 樓現場的輕度失智可對話人數與活動強度。</div>
+      </div>
+      <div class="status-bar">📌 狀態：待致電主任，列為老康泰系列首選詢問</div>
+    </div>
+
+    <!-- 5. 老康泰 -->
+    <div class="center-card">
+      <div class="card-head">
+        <div>
+          <h3 class="card-name">5. 老康泰日照（純精路 1 至 2 樓）</h3>
+          <div class="card-sub">純精路三段 266 號 1 至 2 樓</div>
+        </div>
+      </div>
+      <div class="tag-row">
+        <span class="tag tag-near">📍 離公正路極近</span>
+        <span class="tag tag-large">40 人（中大型）</span>
+        <span class="tag tag-mixed">混合型</span>
+      </div>
+      <div class="contact-box">
+        <strong>統一聯絡窗口：</strong><a href="tel:0952911493">0952-911-493</a>（<strong>主任</strong>）<br>
+        <strong>特色：</strong>社區型空間較無醫院感，團隊活潑、常辦節慶手作
+      </div>
+      <div class="pros-cons">
+        <div class="pro"><strong>✅ 核心優勢：</strong>1 樓出入方便、離家近、氣氛較像社區俱樂部，長輩心理抗拒感通常比進醫院低。</div>
+        <div class="con"><strong>⚠️ 實地必查：</strong><strong>40 人最怕大鍋炒！</strong>務必確認 1 樓與 2 樓是否依失智／認知程度分組帶活動，否則淡漠長輩易被晾在角落。</div>
+      </div>
+      <div class="status-bar">📌 狀態：待致電主任確認分層分組與現有空位</div>
+    </div>
+
+    <!-- 6. 老吉泰 -->
+    <div class="center-card">
+      <div class="card-head">
+        <div>
+          <h3 class="card-name">6. 老吉泰日照（河濱路 1 至 2 樓）</h3>
+          <div class="card-sub">羅東鎮仁愛里河濱路 326 號 1 至 2 樓</div>
+        </div>
+      </div>
+      <div class="tag-row">
+        <span class="tag tag-large">48 人（最大型）</span>
+        <span class="tag tag-mixed">2022 開幕較新</span>
+        <span class="tag tag-mixed">混合型</span>
+      </div>
+      <div class="contact-box">
+        <strong>統一聯絡窗口：</strong><a href="tel:0952911493">0952-911-493</a>（<strong>主任</strong>）<br>
+        <strong>特色：</strong>硬體最新穎，強調生命故事與社區市集互動
+      </div>
+      <div class="pros-cons">
+        <div class="pro"><strong>✅ 核心優勢：</strong>三間之中硬體最新、床位最多（48 床），通常最不需要等候補，適合當作即時銜接備案。</div>
+        <div class="con"><strong>⚠️ 實地必查：</strong>48 人規模最大、環境可能較吵雜，輕度長輩容易疲勞；同樣必問分組機制，且距離公正路比純精路稍遠。</div>
+      </div>
+      <div class="status-bar">📌 狀態：待致電主任一併了解空位與分組機制</div>
+    </div>
+
+  </div>
+
+  <!-- 單元三：參觀防踩雷 5 題 -->
+  <div class="section-title">🔎 電話初篩與實地參觀必問 5 題（請預約上午 10:00 至 11:00 活動時段）</div>
+  <div class="checklist-box">
+    <strong>💡 參觀時不要只聽辦公室簡報，請親自走進活動區觀察以下 5 點：</strong>
+    <ol>
+      <li><strong>空位與排隊實況：</strong>現在有空位嗎？若要候補前面排了幾位、平均等多久？可以先安排 1 至 2 次試托嗎？</li>
+      <li><strong>現場「同溫層」比例：</strong>能自己走路、眼神有互動、能正常聊天的輕度阿姨大概有幾位？坐輪椅或重失能比例佔幾成？</li>
+      <li><strong>角落安靜長輩怎麼被對待：</strong>刻意觀察 5 分鐘現場最安靜的長輩，老師會主動過去遞材料邀請他參與，還是放著他發呆？（40 至 48 人大場必問如何分組。）</li>
+      <li><strong>真實課表與體能強度：</strong>索取上個月完整課表；扣掉吃飯與午睡，一天真正動腦＋活動有幾小時？體能課是站立肌力還是只坐著甩手？</li>
+      <li><strong>長照資格與接送：</strong>確認 1966 長照評估（CMS 2 級以上）銜接流程、公正路 317 巷交通車路線與一般戶自負額估算。</li>
+    </ol>
+  </div>
+
+  <div class="tip-box">
+    <strong>🗣️ 帶媽媽試上的黃金話術（避免自尊心反彈）：</strong>媽媽以前精明能幹、喜歡張羅幫人，千萬不要說「送去日照給人照顧」。請全家統一包裝成<strong>「社區大學開的銀髮手作／運動班」</strong>或<strong>「老師缺人手，請阿姨去幫忙大家一起做點心」</strong>！<br>
+    <strong>🔄 備案提醒：</strong>若參觀完覺得目前全日日照退化偏重，也可同步評估羅東半天制的<strong>「失智社區服務據點（樂智據點）」</strong>（純收能自理輕度長輩，適合過渡銜接）。
+  </div>
+
+  <!-- 單元四：家庭訪查評分表 -->
+  <div class="section-title">📝 家人訪查心得與評分紀錄表（列印填寫／後續持續更新）</div>
+  <table>
+    <tr>
+      <th style="width: 20%;">機構名稱</th>
+      <th style="width: 14%;">訪查日期</th>
+      <th style="width: 16%;">空位／候補</th>
+      <th style="width: 11%;">輕度同溫層</th>
+      <th style="width: 11%;">主動引導度</th>
+      <th style="width: 11%;">活動強度</th>
+      <th style="width: 17%;">媽媽反應與備註</th>
+    </tr>
+    <tr>
+      <td><strong>瑪利亞 (20人)</strong></td>
+      <td></td>
+      <td>目前額滿（可排隊）</td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>家旁・13:30 至 14:00 找蕭小姐</td>
+    </tr>
+    <tr>
+      <td><strong>聖母樂智 7F (30人)</strong></td>
+      <td></td>
+      <td></td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>純失智 1:6</td>
+    </tr>
+    <tr>
+      <td><strong>聖母樂活 1F (30人)</strong></td>
+      <td></td>
+      <td></td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>1F 開放空間</td>
+    </tr>
+    <tr>
+      <td><strong>老福泰 4F (22人)</strong></td>
+      <td></td>
+      <td></td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>純精路小規模</td>
+    </tr>
+    <tr>
+      <td><strong>老康泰 1～2F (40人)</strong></td>
+      <td></td>
+      <td></td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>必確認分組</td>
+    </tr>
+    <tr>
+      <td><strong>老吉泰 1～2F (48人)</strong></td>
+      <td></td>
+      <td></td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>___ / 5</td>
+      <td>硬體新・必確認分組</td>
+    </tr>
+  </table>
+
+  <div class="footer">羅東家事務 日照評估維護專案 ｜ 發布帳號：s9511878 ｜ 最後更新：2026年12月01日</div>
+
+</div>
+
+<script>
+  (function() {
+    try {
+      var ua = (navigator.userAgent || '').toLowerCase();
+      if (ua.indexOf('line') > -1) {
+        var modal = document.getElementById('lineGuideModal');
+        if (modal) { modal.classList.remove('hidden'); }
+      }
+    } catch(e) {}
+  })();
+</script>
+</body>
+</html>
