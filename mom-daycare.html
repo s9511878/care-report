@@ -36,7 +36,7 @@
     padding: 20px 14px;
   }
   .container {
-    max-width: 960px;
+    max-width: 980px;
     margin: 0 auto;
     background: #ffffff;
     padding: 32px 36px;
@@ -80,11 +80,11 @@
   .profile-banner {
     background: #f0fdfa;
     border-left: 5px solid #0d9488;
-    padding: 12px 16px;
+    padding: 13px 17px;
     border-radius: 6px;
     margin-top: 14px;
     font-size: 15.5px;
-    line-height: 1.65;
+    line-height: 1.7;
   }
   .section-title {
     font-size: 19px;
@@ -101,28 +101,70 @@
     background: #fff7ed;
     border-left-color: #ea580c;
   }
+  .section-title.cost {
+    color: #1e40af;
+    background: #eff6ff;
+    border-left-color: #2563eb;
+  }
+  .cost-highlight {
+    background: #eff6ff;
+    border: 1.5px solid #93c5fd;
+    border-left: 6px solid #2563eb;
+    border-radius: 8px;
+    padding: 15px 19px;
+    margin-bottom: 16px;
+    font-size: 15.5px;
+    line-height: 1.7;
+  }
+  .cost-highlight strong.title {
+    display: block;
+    font-size: 17px;
+    color: #1e3a8a;
+    margin-bottom: 6px;
+  }
+  .row-active td {
+    background: #fef9c3 !important;
+    font-weight: 700;
+  }
   .warn-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 12px;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
   }
   .warn-card {
     background: #fff7ed;
     border: 1px solid #fed7aa;
     border-radius: 8px;
-    padding: 13px 15px;
+    padding: 14px 16px;
     font-size: 15px;
+    line-height: 1.65;
   }
   .warn-card strong {
     display: block;
     color: #9a3412;
-    margin-bottom: 5px;
+    margin-bottom: 6px;
     font-size: 16px;
+  }
+  .group-box {
+    background: #fdf4ff;
+    border: 1.5px solid #e879f9;
+    border-left: 6px solid #a21caf;
+    border-radius: 8px;
+    padding: 15px 19px;
+    margin-bottom: 18px;
+    font-size: 15.5px;
+    line-height: 1.7;
+  }
+  .group-box strong.title {
+    display: block;
+    font-size: 17px;
+    color: #86198f;
+    margin-bottom: 6px;
   }
   .center-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(410px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
     gap: 16px;
     margin-bottom: 20px;
   }
@@ -134,7 +176,6 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
-    position: relative;
   }
   .center-card.priority {
     border-color: #0d9488;
@@ -142,10 +183,6 @@
     box-shadow: 0 4px 12px rgba(13, 148, 136, 0.08);
   }
   .card-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 8px;
     border-bottom: 1px dashed #cbd5e1;
     padding-bottom: 10px;
   }
@@ -178,6 +215,7 @@
   .tag-full { background: #fef3c7; color: #92400e; }
   .tag-near { background: #ccfbf1; color: #115e59; }
   .tag-large { background: #fee2e2; color: #991b1b; }
+  .tag-price { background: #e0e7ff; color: #3730a3; }
   .contact-box {
     background: #f8fafc;
     border: 1px solid #e2e8f0;
@@ -200,6 +238,14 @@
     border-radius: 4px;
     font-size: 14px;
   }
+  .story-line {
+    background: #f8fafc;
+    border-left: 3px solid #94a3b8;
+    padding: 7px 11px;
+    font-size: 14.5px;
+    color: #334155;
+    line-height: 1.55;
+  }
   .pros-cons {
     font-size: 15px;
     line-height: 1.6;
@@ -217,18 +263,18 @@
   table {
     width: 100%;
     border-collapse: collapse;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
     font-size: 15px;
   }
   th {
     background: #1e293b;
     color: #ffffff;
-    padding: 10px 10px;
+    padding: 9px 10px;
     text-align: left;
     border: 1px solid #cbd5e1;
   }
   td {
-    padding: 9px 10px;
+    padding: 8.5px 10px;
     border: 1px solid #cbd5e1;
     vertical-align: middle;
   }
@@ -300,11 +346,11 @@
     table { font-size: 13.5px; }
   }
   @media print {
-    body { background: #fff; padding: 0; font-size: 11.5px; }
+    body { background: #fff; padding: 0; font-size: 11px; }
     .container { max-width: 100%; padding: 0; box-shadow: none; border: none; }
     .top-nav, .line-guide-modal { display: none !important; }
     .center-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
-    .center-card, .warn-card, .checklist-box, table { page-break-inside: avoid; }
+    .center-card, .warn-card, .checklist-box, .cost-highlight, .group-box, table { page-break-inside: avoid; }
   }
 </style>
 </head>
@@ -316,7 +362,7 @@
     <div class="line-guide-icon">🌐</div>
     <div class="line-guide-title">建議在外部瀏覽器中開啟</div>
     <div class="line-guide-steps">
-      為確保看到最新更新的日照訪查紀錄並方便直接撥打電話：<br><br>
+      為確保看到最新更新的日照費用、分組標準與訪查紀錄：<br><br>
       <div><strong>1. 點擊右上角或右下角的</strong> <span class="highlight-badge">[ ⋮ ]</span> 或 <span class="highlight-badge">[ ⋯ ]</span></div>
       <div><strong>2. 點選</strong> <span class="highlight-text">「在預設瀏覽器中開啟」</span> 或 <span class="highlight-text">「以 Safari 開啟」</span></div>
     </div>
@@ -327,112 +373,168 @@
 <div class="container">
 
   <div class="top-nav">
-    <a href="mom-report.html?v=20261201" class="nav-btn btn-back">📋 返回：媽媽阿茲海默標靶新藥雙軌評估報告</a>
+    <a href="mom-report.html?v=20261201b" class="nav-btn btn-back">📋 返回：媽媽阿茲海默標靶新藥雙軌評估報告</a>
     <button class="nav-btn btn-print" onclick="window.print()">🖨️ 列印／存成 PDF 帶去參觀比較</button>
   </div>
 
   <div class="header">
     <h1>陳李美玉 女士 羅東 6 間日照中心評估與家庭討論總表</h1>
-    <div class="subtitle">雙軌護腦專案（標靶新藥 ＋ 長期日照高頻刺激）｜ 持續維護版 ｜ 更新日期：2026年12月01日</div>
+    <div class="subtitle">雙軌護腦專案（標靶新藥 ＋ 長期日照高頻刺激）｜ 持續維護版 v2 ｜ 更新日期：2026年12月01日</div>
     <div class="profile-banner">
-      <strong>媽媽關鍵評估條件：</strong>78 歲、輕度阿茲海默失智（<code>CDR = 1.0</code>、<code>MMSE = 16</code>）、深部白質病變 <code>Fazekas = 2</code>；住家位於<strong>羅東公正路 317 巷附近</strong>。能自己走路自理、過去非常能幹，目前屬於<strong>「淡漠／啟動障礙（Apathy）」</strong>（個性客氣安靜、不主動找事與排程）。<br>
-      <strong>核心選校原則：</strong><strong>（1）小規模或有明確分組</strong>（避免安靜長輩被晾在角落）＋ <strong>（2）有能對話的輕度同溫層</strong> ＋ <strong>（3）離家近、接送摩擦力低</strong>。
+      <strong>媽媽現有資格與評估條件：</strong>78 歲、<strong>已核定長照 <code>CMS 第 3 級</code>（2026 年 4 月核定，並已領有輕度失智身障證明，可直接排隊入托！）</strong>；輕度阿茲海默失智（<code>CDR = 1.0</code>、<code>MMSE = 16</code>）、深部白質病變 <code>Fazekas = 2</code>；住<strong>羅東公正路 317 巷附近</strong>。能走路自理、過去非常能幹，目前呈<strong>「淡漠／啟動障礙（Apathy）」</strong>（安靜客氣、不主動找事與排程）。
     </div>
   </div>
 
-  <!-- 單元一：去濾鏡防踩雷提醒 -->
-  <div class="section-title warn">⚠️ 家庭討論共識：看日照中心別只看裝潢，先避開這 4 個真實地雷</div>
+  <!-- 單元一：費用精算與 CMS 等級策略 -->
+  <div class="section-title cost">💰 6 間通用收費標準（一般戶 16%）與媽媽「CMS 第 3 級」精算策略</div>
+  <table>
+    <tr>
+      <th style="width: 21%;">長照失能等級 (CMS)</th>
+      <th style="width: 17%;">每月補助總額度</th>
+      <th style="width: 15%;">全日公定總價</th>
+      <th style="width: 19%;">一般戶每日自付 (16%)</th>
+      <th style="width: 28%;">每月額度夠上幾天全日？</th>
+    </tr>
+    <tr>
+      <td>第 2 級</td>
+      <td>10,020 元／月</td>
+      <td>675 元／天</td>
+      <td><strong>108 元／天</strong>（半日 54 元）</td>
+      <td>僅夠約 14 天（第 15 天起超額變全自費 675 元）</td>
+    </tr>
+    <tr class="row-active">
+      <td>⭐ 第 3 級（媽媽目前）</td>
+      <td>15,460 元／月</td>
+      <td>840 元／天</td>
+      <td><strong>134 元／天</strong>（半日 67 元）</td>
+      <td><strong>夠上約 18 天／月</strong>（一週去 4 天整月不超額！）</td>
+    </tr>
+    <tr>
+      <td>第 4 級</td>
+      <td>18,580 元／月</td>
+      <td>920 元／天</td>
+      <td><strong>147 元／天</strong>（半日 73 元）</td>
+      <td>夠上約 20 天／月（一週去滿 5 天時適用）</td>
+    </tr>
+    <tr>
+      <td>第 5 至 8 級</td>
+      <td>24,100～36,180 元</td>
+      <td>1,045～1,285 元</td>
+      <td><strong>167～205 元／天</strong></td>
+      <td>足夠上滿整月 22 天</td>
+    </tr>
+  </table>
+
+  <div class="cost-highlight">
+    <strong class="title">💡 關鍵算帳與制度提醒：這 6 間基本費完全相同，且現階段「維持第 3 級」最划算！</strong>
+    &bull; <strong>午餐＋點心已內含</strong>：6 間皆為宜蘭長照特約，全日自付額（第 3 級 <strong>134 元／天</strong>）已包含午餐與下午點心，依法不得額外收一般伙食費。<br>
+    &bull; <strong>交通車與離家近的隱藏優勢</strong>：交通接送（BD03）一般戶約 <strong>18 元／單趟（來回約 36 至 37 元）</strong>，但會一起扣每月總額度。像<strong>瑪利亞（家旁孔子廟對面）</strong>或<strong>純精路老福泰／老康泰</strong>，若家人順路接送，省下的補助額度每月可多換好幾天日照課！<br>
+    &bull; <strong>唯一小價差在自費細項</strong>：如聖母樂智有常規藥品保管費 300 元／月（不需代管餵藥則免）、各館放學時間（如瑪利亞至 17:30）與逾時延托費不同。<br>
+    &bull; <strong>為何暫不急著申請升第 4 級？</strong>唯獨<strong>宜蘭縣長照所「照管專員」</strong>有權調整等級（病情變化隨時可撥 1966 或找 A 個管提前複評，領身障證明不會自動跳級）。因初期建議媽媽一週先上 <strong>2 到 4 天</strong> 適應，<strong>現有第 3 級（夠 18 天、每天 134 元）比升第 4 級（每天漲為 147 元）反而更省錢！</strong>等未來媽媽想一週去滿 5 天加搭車導致額度不夠時，再申請複評升 4 級最聰明（複評時家屬務必在旁補充洗澡拖很久、煮飯忘調味、防跌防走失等真實狀況）。
+  </div>
+
+  <!-- 單元二：去濾鏡防踩雷與分桌分組拆解 -->
+  <div class="section-title warn">⚠️ 去濾鏡實戰共識：破解「亮點活動包裝」、「插管照片誤會」與「團進團出問題」</div>
   <div class="warn-grid">
     <div class="warn-card">
-      <strong>1. 同儕程度落差導致排斥</strong>
-      以前很能幹的輕度媽媽，若看到現場多數人坐輪椅或重度無法對話，很容易反彈「我又沒那麼慘、不要去」。
+      <strong>1. 特殊亮點活動 ≠ 平日日常照護</strong>
+      媒體拍的「一日市集、舞台劇、外出吃壽司」都是節慶或季度活動！實地參觀務必挑<strong>週二至週四上午 10:00 至 10:45</strong>，看沒有包裝的普通日常課。
     </div>
     <div class="warn-card">
-      <strong>2. 安靜乖巧最容易被晾在角落</strong>
-      照服員常忙於顧失能或躁動長輩；40 人以上大場若無細分組，不吵不鬧的媽媽極易坐著發呆一整天。
+      <strong>2. 破解網路「插鼻胃管照片」誤會</strong>
+      瑪利亞或聖母官網出現插鼻胃管臥床照片，是因為與隔壁<strong>「24 小時住宿型養護中心（如北成路 17 號）」共用網站相簿</strong>！日照中心依法規人力原則上不收複雜管路重症，但<strong>混合型仍有坐輪椅長輩，必須看區隔</strong>。
     </div>
     <div class="warn-card">
-      <strong>3. 真實活動強度常低於想像</strong>
-      扣掉吃飯與午睡 1.5 到 2 小時，真正動腦與體能往往不到 1.5 小時；要看課表是否只有坐姿甩手。
-    </div>
-    <div class="warn-card">
-      <strong>4. 熱門小場額滿，切忌乾等</strong>
-      需先打 <strong>1966</strong> 申請長照等級（CMS 2 級以上）；建議「優先卡位排隊＋同步找空位銜接」雙線進行。
+      <strong>3. 嚴防安靜乖巧被「晾在角落」</strong>
+      照服員常忙於顧輪椅或躁動長輩；媽媽不吵不鬧、什麼都說「沒關係」，若在 40 人大場沒有分組，極易坐著發呆一整天。
     </div>
   </div>
 
-  <!-- 單元二：6 間日照中心詳細卡片 -->
-  <div class="section-title">🏫 羅東 6 間日照中心詳細評估與聯絡窗口（可直接點擊撥號）</div>
+  <div class="group-box">
+    <strong class="title">🧩 核心關鍵：進去是「20 人團進團出」還是「分小團體區隔」？怎麼一眼看穿？</strong>
+    &bull; <strong>早操、共餐、慶生（合流但要「分桌」）</strong>：大活動雖一起進行，但優質機構會設<strong>「固定同溫層閨蜜桌」</strong>——把 4 到 6 位能自己吃飯、能正常聊天的輕度阿姨排同一桌，與輪椅餵食區分開，媽媽才不會覺得被當病人。<br>
+    &bull; <strong>平日核心課程看規模</strong>：<strong>20 至 22 人小場（瑪利亞、老福泰）</strong>通常在同一大廳拆成 2 至 3 桌給不同難度教材（關鍵看現場湊不湊得到 4 至 6 位輕度同學）；<strong>30 人純失智（聖母樂智）</strong>人力最足（1:6），最易做角落教學與備餐分工；<strong>40 至 48 人跨樓層（老康泰、老吉泰）</strong>必問 1、2 樓是否把「輕度活力組」與「輪椅失能組」分層帶課。<br>
+    &bull; <strong>🎯 參觀必殺實測問法</strong>：看各桌是不是全發同一張幼稚園塗鴉紙（假分組），並直接請主任／護理長指給你看：<strong>「如果媽媽下個月來，吃飯跟上課會坐哪一桌？那一桌現在是哪幾位阿姨？」</strong>
+  </div>
+
+  <!-- 單元三：6 間日照中心詳細卡片 -->
+  <div class="section-title">🏫 羅東 6 間日照中心詳細評估、創辦底蘊與聯絡窗口（點擊電話可直接撥號）</div>
   <div class="center-grid">
 
     <!-- 1. 瑪利亞 -->
     <div class="center-card priority">
       <div class="card-head">
-        <div>
-          <h3 class="card-name">1. 瑪利亞日間照顧中心</h3>
-          <div class="card-sub">天主教靈醫修女會 ｜ 北成路一段 19 號（孔子廟對面）</div>
-        </div>
+        <h3 class="card-name">1. 瑪利亞日間照顧中心</h3>
+        <div class="card-sub">天主教靈醫修女會 ｜ 北成路一段 19 號（孔子廟對面）</div>
       </div>
       <div class="tag-row">
         <span class="tag tag-near">📍 就在家旁邊！</span>
         <span class="tag tag-small">20 人（最小規模）</span>
         <span class="tag tag-mixed">混合型</span>
+        <span class="tag tag-price">CMS 3級：134元/天</span>
         <span class="tag tag-full">目前額滿・可預約評估</span>
       </div>
       <div class="contact-box">
         <strong>聯絡窗口：</strong><a href="tel:039512060">03-951-2060</a> 找 <strong>蕭小姐</strong><br>
-        <strong>預約通話時段：</strong><span class="call-time">13:30 至 14:00</span>
+        <strong>預約通話時段：</strong><span class="call-time">13:30 至 14:00</span>（服務時間 07:00～17:30）
+      </div>
+      <div class="story-line">
+        <strong>背景與點滴：</strong>修女會深耕羅東逾 70 年，相鄰長照中心歷年評鑑優／甲等；曾紀錄帶長輩外出吃藏壽司、羅商附幼老幼共融（請勿與隔壁 17 號住宿養護院管路照片混淆）。
       </div>
       <div class="pros-cons">
-        <div class="pro"><strong>✅ 核心優勢：</strong>就在公正路住家旁（孔子廟對面），接送與突發應變最省力；20 人最小規模＋口碑環境佳，安靜長輩不易被忽略。</div>
-        <div class="con"><strong>⚠️ 實地必查：</strong>目前額滿須先預約評估排候補；因鄰近住宿型老人長照中心，須確認現場「能走路聊天的輕度長輩比例」夠不夠高。</div>
+        <div class="pro"><strong>✅ 核心優勢：</strong>離家最近（自接可省交通補助額度）、20 人最小班老師顧得到、放學時間晚（17:30）。</div>
+        <div class="con"><strong>⚠️ 平日必查：</strong>目前額滿須先卡位；參觀時直接看這 20 人裡「能走路聊天的輕度閨蜜桌」有幾位阿姨。</div>
       </div>
-      <div class="status-bar">📌 狀態：優先卡位！待於 13:30 至 14:00 致電蕭小姐預約參觀評估</div>
+      <div class="status-bar">📌 狀態：優先卡位！13:30 至 14:00 致電蕭小姐預約平日上午參觀</div>
     </div>
 
     <!-- 2. 聖母樂智 -->
     <div class="center-card priority">
       <div class="card-head">
-        <div>
-          <h3 class="card-name">2. 聖母醫院「樂智」日照</h3>
-          <div class="card-sub">馬仁光紀念大樓 7 樓 ｜ 中正南路 160 號</div>
-        </div>
+        <h3 class="card-name">2. 聖母醫院「樂智」日照</h3>
+        <div class="card-sub">馬仁光紀念大樓 7 樓 ｜ 中正南路 160 號</div>
       </div>
       <div class="tag-row">
         <span class="tag tag-pure">🧠 純失智專責（照服比 1:6）</span>
         <span class="tag tag-small">30 人</span>
+        <span class="tag tag-price">CMS 3級：134元/天</span>
       </div>
       <div class="contact-box">
         <strong>聯絡窗口：</strong><a href="tel:039544106">03-9544106</a> 轉 <strong>8753、8754</strong>（<strong>陳依婷 護理師</strong>）<br>
-        <strong>特色：</strong>只收確診失智症長輩，具醫院醫療後盾
+        <strong>自費備註：</strong>常規藥品代管費 300 元／月（不需代管則免）
+      </div>
+      <div class="story-line">
+        <strong>背景與點滴：</strong>設防焦慮<strong>環形走廊與空中花園</strong>；陳依婷護理師曾紀錄「揹書包上學」、手作仙草芋圓與一日市集叫賣算錢（但市集屬特殊活動，仍須看平日課）。
       </div>
       <div class="pros-cons">
-        <div class="pro"><strong>✅ 核心優勢：</strong>法定照服比最高，最懂引導淡漠型失智長輩（烹飪分工、園藝、懷舊治療），最能勾起媽媽過去能幹的成就感。</div>
-        <div class="con"><strong>⚠️ 實地必查：</strong>口碑高最容易滿床要排候補；須確認現場中度以上比例會不會太高，以及 7 樓醫院環境媽媽是否排斥。</div>
+        <div class="pro"><strong>✅ 核心優勢：</strong>人力比最高（1:6），最易執行角落教學與分工備餐，最能喚起媽媽過去能幹的成就感。</div>
+        <div class="con"><strong>⚠️ 平日必查：</strong>易滿床需候補；必看平日輕度桌與中重度失智者的分組區隔，及媽媽是否排斥 7 樓醫院環境。</div>
       </div>
-      <div class="status-bar">📌 狀態：優先卡位！待致電詢問候補時間並與 1F 樂活約同日參觀</div>
+      <div class="status-bar">📌 狀態：優先卡位！待致電問候補並與 1F 樂活約同日平日上午參觀</div>
     </div>
 
     <!-- 3. 聖母樂活 -->
     <div class="center-card">
       <div class="card-head">
-        <div>
-          <h3 class="card-name">3. 聖母醫院「樂活」日照</h3>
-          <div class="card-sub">馬仁光紀念大樓 1 樓 ｜ 中正南路 160 號</div>
-        </div>
+        <h3 class="card-name">3. 聖母醫院「樂活」日照</h3>
+        <div class="card-sub">馬仁光紀念大樓 1 樓 ｜ 中正南路 160 號</div>
       </div>
       <div class="tag-row">
-        <span class="tag tag-mixed">1 樓出入便利</span>
+        <span class="tag tag-mixed">1 樓出入便利・SNQ標章</span>
         <span class="tag tag-small">30 人</span>
-        <span class="tag tag-mixed">失能＋失智混合型</span>
+        <span class="tag tag-mixed">混合型</span>
+        <span class="tag tag-price">CMS 3級：134元/天</span>
       </div>
       <div class="contact-box">
         <strong>聯絡窗口：</strong><a href="tel:039544106">03-9544106</a> 分機 <strong>8121</strong>（<strong>蔡美玲 護理長</strong>）<br>
-        <strong>特色：</strong>主打「自立支援、零約束、復能」，鄰近輔具中心
+        <strong>特色：</strong>鄰近輔具中心，可與 7 樓樂智同趟上下樓比較
+      </div>
+      <div class="story-line">
+        <strong>背景與點滴：</strong>獲 <strong>SNQ 國家品質標章</strong>，蔡美玲護理長團隊強調個別化餐食質地調整與「自立支援、零約束」（不隨便代勞，鼓勵自己動手）。
       </div>
       <div class="pros-cons">
-        <div class="pro"><strong>✅ 核心優勢：</strong>1 樓空間開放感佳；可能有較多頭腦清醒、僅身體較弱的亞健康長輩，對輕度失智長輩自尊心衝擊較小。</div>
-        <div class="con"><strong>⚠️ 實地必查：</strong>坐輪椅失能者比例可能偏高；照服比（約 1:8 至 1:10）低於樂智，須看老師有沒有餘力主動帶動安靜的媽媽。</div>
+        <div class="pro"><strong>✅ 核心優勢：</strong>1 樓空間開放；常有頭腦清楚僅身體較弱的長輩，輕度媽媽較不會覺得整間都是失智病人。</div>
+        <div class="con"><strong>⚠️ 平日必查：</strong>輪椅失能者比例可能較高；照服比（約 1:8～1:10）低於樂智，須看有無分桌與主動引導。</div>
       </div>
       <div class="status-bar">📌 狀態：待致電與 7F 樂智安排同日上午一次參觀比較</div>
     </div>
@@ -440,23 +542,25 @@
     <!-- 4. 老福泰 -->
     <div class="center-card priority">
       <div class="card-head">
-        <div>
-          <h3 class="card-name">4. 老福泰日照（純精路 4 樓）</h3>
-          <div class="card-sub">老康泰集團同棟 4 樓 ｜ 純精路三段 266 號 4 樓</div>
-        </div>
+        <h3 class="card-name">4. 老福泰日照（純精路 4 樓）</h3>
+        <div class="card-sub">老康泰集團同棟 4 樓 ｜ 純精路三段 266 號 4 樓</div>
       </div>
       <div class="tag-row">
         <span class="tag tag-near">📍 離公正路極近</span>
         <span class="tag tag-small">22 人（同集團最小！）</span>
         <span class="tag tag-mixed">混合型</span>
+        <span class="tag tag-price">CMS 3級：134元/天</span>
       </div>
       <div class="contact-box">
         <strong>統一聯絡窗口：</strong><a href="tel:0952911493">0952-911-493</a>（<strong>主任</strong>）<br>
-        <strong>策略：</strong>一通電話可請主任同時評估老福泰、老康泰、老吉泰三家空位
+        <strong>策略：</strong>一通電話請主任同時比對老福泰、老康泰、老吉泰三館現況
+      </div>
+      <div class="story-line">
+        <strong>背景與點滴：</strong>執行長邱翊烜因自身照顧身障女兒之同理心創立三館；老福泰（2020 年開）定位為深化同理心與細緻照顧的 22 人小規模館。
       </div>
       <div class="pros-cons">
-        <div class="pro"><strong>✅ 核心優勢：</strong>離家非常近，且規模僅 22 人（老康泰的一半），空間單純、人際壓力低，淡漠長輩較不易被忽略。</div>
-        <div class="con"><strong>⚠️ 實地必查：</strong>位於 4 樓需搭電梯；須直接問主任目前 4 樓現場的輕度失智可對話人數與活動強度。</div>
+        <div class="pro"><strong>✅ 核心優勢：</strong>離家極近，且僅 22 人小班（老康泰一半），空間單純，安靜淡漠媽媽較不易被邊緣化。</div>
+        <div class="con"><strong>⚠️ 平日必查：</strong>位於 4 樓需搭電梯；須直接確認 4 樓目前輕度可對話人數、輪椅比例與分桌教材。</div>
       </div>
       <div class="status-bar">📌 狀態：待致電主任，列為老康泰系列首選詢問</div>
     </div>
@@ -464,140 +568,145 @@
     <!-- 5. 老康泰 -->
     <div class="center-card">
       <div class="card-head">
-        <div>
-          <h3 class="card-name">5. 老康泰日照（純精路 1 至 2 樓）</h3>
-          <div class="card-sub">純精路三段 266 號 1 至 2 樓</div>
-        </div>
+        <h3 class="card-name">5. 老康泰日照（純精路 1 至 2 樓）</h3>
+        <div class="card-sub">純精路三段 266 號 1 至 2 樓</div>
       </div>
       <div class="tag-row">
         <span class="tag tag-near">📍 離公正路極近</span>
         <span class="tag tag-large">40 人（中大型）</span>
         <span class="tag tag-mixed">混合型</span>
+        <span class="tag tag-price">CMS 3級：134元/天</span>
       </div>
       <div class="contact-box">
         <strong>統一聯絡窗口：</strong><a href="tel:0952911493">0952-911-493</a>（<strong>主任</strong>）<br>
-        <strong>特色：</strong>社區型空間較無醫院感，團隊活潑、常辦節慶手作
+        <strong>館內電話備查：</strong>03-9560956
+      </div>
+      <div class="story-line">
+        <strong>背景與點滴：</strong>同集團創始首店（規劃「幸福+、健康+、活力+」），營運最成熟、福祉車隊車型彈性高。
       </div>
       <div class="pros-cons">
-        <div class="pro"><strong>✅ 核心優勢：</strong>1 樓出入方便、離家近、氣氛較像社區俱樂部，長輩心理抗拒感通常比進醫院低。</div>
-        <div class="con"><strong>⚠️ 實地必查：</strong><strong>40 人最怕大鍋炒！</strong>務必確認 1 樓與 2 樓是否依失智／認知程度分組帶活動，否則淡漠長輩易被晾在角落。</div>
+        <div class="pro"><strong>✅ 核心優勢：</strong>1 樓出入方便、離家近、無醫院壓迫感；若 40 人有做分流，反而容易湊滿一桌輕度同學。</div>
+        <div class="con"><strong>⚠️ 平日必查：</strong><strong>必確認 1、2 樓有無依「輕度活力 vs 輪椅失能」分層帶課！</strong>若全擠同一廳團進團出就不適合。</div>
       </div>
-      <div class="status-bar">📌 狀態：待致電主任確認分層分組與現有空位</div>
+      <div class="status-bar">📌 狀態：待致電主任確認 1F／2F 分流機制與空位</div>
     </div>
 
     <!-- 6. 老吉泰 -->
     <div class="center-card">
       <div class="card-head">
-        <div>
-          <h3 class="card-name">6. 老吉泰日照（河濱路 1 至 2 樓）</h3>
-          <div class="card-sub">羅東鎮仁愛里河濱路 326 號 1 至 2 樓</div>
-        </div>
+        <h3 class="card-name">6. 老吉泰日照（河濱路 1 至 2 樓）</h3>
+        <div class="card-sub">羅東鎮仁愛里河濱路 326 號 1 至 2 樓</div>
       </div>
       <div class="tag-row">
         <span class="tag tag-large">48 人（最大型）</span>
-        <span class="tag tag-mixed">2022 開幕較新</span>
+        <span class="tag tag-mixed">2022 開幕最新</span>
         <span class="tag tag-mixed">混合型</span>
+        <span class="tag tag-price">CMS 3級：134元/天</span>
       </div>
       <div class="contact-box">
         <strong>統一聯絡窗口：</strong><a href="tel:0952911493">0952-911-493</a>（<strong>主任</strong>）<br>
-        <strong>特色：</strong>硬體最新穎，強調生命故事與社區市集互動
+        <strong>館內電話備查：</strong>03-9651138
+      </div>
+      <div class="story-line">
+        <strong>背景與點滴：</strong>主打長輩生命故事數位紀錄與社區市集，曾促成舞台劇《阿嬤的願望》演出（注意：市集與舞台劇皆屬特殊活動，須看平日日常）。
       </div>
       <div class="pros-cons">
-        <div class="pro"><strong>✅ 核心優勢：</strong>三間之中硬體最新、床位最多（48 床），通常最不需要等候補，適合當作即時銜接備案。</div>
-        <div class="con"><strong>⚠️ 實地必查：</strong>48 人規模最大、環境可能較吵雜，輕度長輩容易疲勞；同樣必問分組機制，且距離公正路比純精路稍遠。</div>
+        <div class="pro"><strong>✅ 核心優勢：</strong>硬體最新、床位最多（48 床），通常最不需久候，適合作為無空位時的即時銜接備案。</div>
+        <div class="con"><strong>⚠️ 平日必查：</strong>48 人規模最大易吵雜；必看平日上午如何分組區隔輪椅長輩，且距公正路稍遠。</div>
       </div>
-      <div class="status-bar">📌 狀態：待致電主任一併了解空位與分組機制</div>
+      <div class="status-bar">📌 狀態：待致電主任一併了解空位與平日分組方式</div>
     </div>
 
   </div>
 
-  <!-- 單元三：參觀防踩雷 5 題 -->
-  <div class="section-title">🔎 電話初篩與實地參觀必問 5 題（請預約上午 10:00 至 11:00 活動時段）</div>
+  <!-- 單元四：參觀防踩雷 6 題 -->
+  <div class="section-title">🔎 電話初篩與「週二至週四上午 10:00～10:45」平日參觀必核 6 題</div>
   <div class="checklist-box">
-    <strong>💡 參觀時不要只聽辦公室簡報，請親自走進活動區觀察以下 5 點：</strong>
+    <strong>💡 媽媽已有 CMS 第 3 級資格，參觀時請略過宣傳簡報，直接走進活動區核對：</strong>
     <ol>
-      <li><strong>空位與排隊實況：</strong>現在有空位嗎？若要候補前面排了幾位、平均等多久？可以先安排 1 至 2 次試托嗎？</li>
-      <li><strong>現場「同溫層」比例：</strong>能自己走路、眼神有互動、能正常聊天的輕度阿姨大概有幾位？坐輪椅或重失能比例佔幾成？</li>
-      <li><strong>角落安靜長輩怎麼被對待：</strong>刻意觀察 5 分鐘現場最安靜的長輩，老師會主動過去遞材料邀請他參與，還是放著他發呆？（40 至 48 人大場必問如何分組。）</li>
-      <li><strong>真實課表與體能強度：</strong>索取上個月完整課表；扣掉吃飯與午睡，一天真正動腦＋活動有幾小時？體能課是站立肌力還是只坐著甩手？</li>
-      <li><strong>長照資格與接送：</strong>確認 1966 長照評估（CMS 2 級以上）銜接流程、公正路 317 巷交通車路線與一般戶自負額估算。</li>
+      <li><strong>空位與試托：</strong>媽媽目前已核定 CMS 第 3 級，現在有空位嗎？若候補前面排幾位、平均等多久？可先試托 1 至 2 次嗎？</li>
+      <li><strong>直接看「同溫層座位」（最關鍵！）：</strong>「如果媽媽下個月來，<strong>吃飯跟上課會坐哪一桌？那一桌目前是哪幾位能走路聊天的阿姨？</strong>」</li>
+      <li><strong>檢驗真分組 vs 團進團出：</strong>看現場各桌教材是否有分難度（而非全場發同一張塗鴉紙）？老康泰／老吉泰 1、2 樓有無將輕度組與輪椅失能組分開帶？</li>
+      <li><strong>角落安靜長輩待遇：</strong>觀察 5 分鐘現場最安靜的長輩，老師會主動過去遞材料邀請動手，還是放著發呆？</li>
+      <li><strong>平日真實課表與體能：</strong>索取上個月完整課表；扣掉吃飯與午睡，平日真正動腦＋站立體能有幾小時？有無備餐、做點心等能讓媽媽有成就感的任務？</li>
+      <li><strong>自費細項與放學時間：</strong>除 CMS 第 3 級 134 元／天外，有無藥品代管費？表定幾點放學、逾時延托如何計費？</li>
     </ol>
   </div>
 
   <div class="tip-box">
-    <strong>🗣️ 帶媽媽試上的黃金話術（避免自尊心反彈）：</strong>媽媽以前精明能幹、喜歡張羅幫人，千萬不要說「送去日照給人照顧」。請全家統一包裝成<strong>「社區大學開的銀髮手作／運動班」</strong>或<strong>「老師缺人手，請阿姨去幫忙大家一起做點心」</strong>！<br>
-    <strong>🔄 備案提醒：</strong>若參觀完覺得目前全日日照退化偏重，也可同步評估羅東半天制的<strong>「失智社區服務據點（樂智據點）」</strong>（純收能自理輕度長輩，適合過渡銜接）。
+    <strong>🗣️ 帶媽媽試上的黃金話術：</strong>千萬別說「送去日照給人照顧」，請全家統一說<strong>「社區大學開的樂齡手作／運動班」</strong>或<strong>「老師缺幫手，請阿姨去幫忙大家一起做點心」</strong>！<br>
+    <strong>🔄 過渡備案：</strong>若參觀完發現目前全日日照內輪椅或重度比例偏高，可同步請博愛／聖母失智共照中心轉介半天制<strong>「失智社區服務據點（樂智據點）」</strong>（純收能自理輕度長輩）。
   </div>
 
-  <!-- 單元四：家庭訪查評分表 -->
-  <div class="section-title">📝 家人訪查心得與評分紀錄表（列印填寫／後續持續更新）</div>
+  <!-- 單元五：家庭訪查評分表 -->
+  <div class="section-title">📝 家人平日訪查心得與評分紀錄表（列印填寫／後續持續更新）</div>
   <table>
     <tr>
-      <th style="width: 20%;">機構名稱</th>
-      <th style="width: 14%;">訪查日期</th>
-      <th style="width: 16%;">空位／候補</th>
-      <th style="width: 11%;">輕度同溫層</th>
-      <th style="width: 11%;">主動引導度</th>
-      <th style="width: 11%;">活動強度</th>
-      <th style="width: 17%;">媽媽反應與備註</th>
+      <th style="width: 19%;">機構名稱</th>
+      <th style="width: 12%;">參觀日期</th>
+      <th style="width: 15%;">空位／候補</th>
+      <th style="width: 12%;">輕度同桌人數</th>
+      <th style="width: 12%;">真分組區隔</th>
+      <th style="width: 12%;">主動引導度</th>
+      <th style="width: 18%;">自費細項與媽媽反應備註</th>
     </tr>
     <tr>
       <td><strong>瑪利亞 (20人)</strong></td>
       <td></td>
-      <td>目前額滿（可排隊）</td>
+      <td>額滿（可排隊）</td>
+      <td>___ 位</td>
       <td>___ / 5</td>
       <td>___ / 5</td>
-      <td>___ / 5</td>
-      <td>家旁・13:30 至 14:00 找蕭小姐</td>
+      <td>家旁省交通額度・13:30～14:00 蕭小姐</td>
     </tr>
     <tr>
       <td><strong>聖母樂智 7F (30人)</strong></td>
       <td></td>
       <td></td>
+      <td>___ 位</td>
       <td>___ / 5</td>
       <td>___ / 5</td>
-      <td>___ / 5</td>
-      <td>純失智 1:6</td>
+      <td>純失智 1:6・藥品保管 300/月</td>
     </tr>
     <tr>
       <td><strong>聖母樂活 1F (30人)</strong></td>
       <td></td>
       <td></td>
+      <td>___ 位</td>
       <td>___ / 5</td>
       <td>___ / 5</td>
-      <td>___ / 5</td>
-      <td>1F 開放空間</td>
+      <td>SNQ 標章・與 7F 同日比較</td>
     </tr>
     <tr>
       <td><strong>老福泰 4F (22人)</strong></td>
       <td></td>
       <td></td>
+      <td>___ 位</td>
       <td>___ / 5</td>
       <td>___ / 5</td>
-      <td>___ / 5</td>
-      <td>純精路小規模</td>
+      <td>純精路小規模首選詢問</td>
     </tr>
     <tr>
       <td><strong>老康泰 1～2F (40人)</strong></td>
       <td></td>
       <td></td>
+      <td>___ 位</td>
       <td>___ / 5</td>
       <td>___ / 5</td>
-      <td>___ / 5</td>
-      <td>必確認分組</td>
+      <td>必看 1F/2F 有無分層分流</td>
     </tr>
     <tr>
       <td><strong>老吉泰 1～2F (48人)</strong></td>
       <td></td>
       <td></td>
+      <td>___ 位</td>
       <td>___ / 5</td>
       <td>___ / 5</td>
-      <td>___ / 5</td>
-      <td>硬體新・必確認分組</td>
+      <td>硬體最新・看平日非市集日分組</td>
     </tr>
   </table>
 
-  <div class="footer">羅東家事務 日照評估維護專案 ｜ 發布帳號：s9511878 ｜ 最後更新：2026年12月01日</div>
+  <div class="footer">羅東家事務 日照評估維護專案 ｜ 發布帳號：s9511878 ｜ 最後更新：2026年12月01日 (v2)</div>
 
 </div>
 
