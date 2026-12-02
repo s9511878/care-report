@@ -19,7 +19,7 @@
         } catch(e) {}
     })();
 </script>
-<title>陳李美玉女士｜標靶新藥觀念核對 暨 高強度非藥物刺激資源協尋</title>
+<title>標靶新藥雙軌策略：高強度日常刺激資源協尋 暨 特診筆記數值核對</title>
 <style>
   @page {
     size: A4 portrait;
@@ -57,7 +57,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
   }
   .btn {
     display: inline-block;
@@ -69,13 +69,13 @@
     border: none;
     cursor: pointer;
     line-height: 1.4;
+    background: #1a5276;
+    color: #ffffff !important;
   }
-  .btn-print { background: #1a5276; color: #ffffff !important; }
-  .btn-full { background: #475569; color: #ffffff !important; }
   .header {
     border-bottom: 3px solid #1a5276;
-    padding-bottom: 18px;
-    margin-bottom: 22px;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
   }
   .to-badge {
     display: inline-block;
@@ -90,34 +90,9 @@
   h1 {
     font-size: 28px;
     color: #0f172a;
-    margin: 0 0 14px 0;
+    margin: 0;
     line-height: 1.4;
     font-weight: 800;
-  }
-  .patient-box {
-    background: #f8fafc;
-    border-left: 6px solid #2563eb;
-    padding: 14px 20px;
-    font-size: 22px;
-    border-radius: 0 8px 8px 0;
-  }
-  .attr-line {
-    padding: 4px 0;
-    font-size: 22px;
-  }
-  .purpose-box {
-    background: #eff6ff;
-    border: 2px solid #93c5fd;
-    border-radius: 10px;
-    padding: 18px 22px;
-    margin-bottom: 24px;
-    font-size: 22px;
-  }
-  .purpose-box .box-head {
-    font-size: 24px;
-    font-weight: 800;
-    color: #1e3a8a;
-    margin-bottom: 10px;
   }
   .section-title {
     font-size: 25px;
@@ -130,26 +105,18 @@
     border-radius: 0 8px 8px 0;
     line-height: 1.4;
   }
+  .section-title.first {
+    margin-top: 0;
+  }
   .section-title.ask {
     color: #065f46;
     background: #ecfdf5;
     border-left-color: #059669;
   }
-  .data-card {
-    background: #ffffff;
-    border: 1.5px solid #cbd5e1;
-    border-radius: 10px;
-    padding: 16px 22px;
-    margin-bottom: 18px;
-    font-size: 22px;
-  }
-  .data-card .card-label {
-    font-size: 23px;
-    font-weight: 800;
-    color: #1e293b;
-    border-bottom: 1px dashed #cbd5e1;
-    padding-bottom: 8px;
-    margin-bottom: 10px;
+  .section-title.check {
+    color: #1e3a8a;
+    background: #eff6ff;
+    border-left-color: #2563eb;
   }
   .key-point {
     background: #fff7ed;
@@ -157,7 +124,7 @@
     border-left: 6px solid #ea580c;
     border-radius: 10px;
     padding: 18px 22px;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
     font-size: 22px;
   }
   .key-point .kp-title {
@@ -166,39 +133,57 @@
     color: #9a3412;
     margin-bottom: 10px;
   }
+  .attr-line {
+    padding: 6px 0;
+    font-size: 22px;
+  }
   .status-card {
     background: #f8fafc;
     border: 1.5px solid #cbd5e1;
     border-radius: 10px;
-    padding: 16px 22px;
-    margin-bottom: 14px;
+    padding: 14px 20px;
+    margin-bottom: 12px;
     font-size: 22px;
-  }
-  .status-card strong {
-    color: #0f172a;
   }
   .ask-card {
     border: 2px solid #a7f3d0;
     background: #f0fdf4;
     border-radius: 10px;
     padding: 18px 22px;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
     font-size: 22px;
   }
   .ask-card h3 {
-    margin: 0 0 12px 0;
+    margin: 0 0 10px 0;
     font-size: 24px;
     color: #065f46;
     line-height: 1.4;
   }
-  .ask-item {
-    padding: 8px 0;
-    border-top: 1px dashed #a7f3d0;
+  .data-card {
+    background: #f8fafc;
+    border: 2px solid #93c5fd;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 18px;
     font-size: 22px;
   }
-  .ask-item:first-of-type {
-    border-top: none;
-    padding-top: 0;
+  .data-note {
+    background: #eff6ff;
+    border-left: 5px solid #2563eb;
+    padding: 12px 16px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 16px;
+    font-size: 22px;
+    color: #1e3a8a;
+  }
+  .data-row {
+    padding: 9px 0;
+    border-bottom: 1px dashed #cbd5e1;
+    font-size: 22px;
+  }
+  .data-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
   }
   .footer {
     text-align: right;
@@ -251,9 +236,9 @@
     .top-bar, .line-guide-modal { display: none !important; }
     .to-badge { font-size: 13px; }
     h1 { font-size: 18px; }
-    .patient-box, .attr-line, .purpose-box, .data-card, .key-point, .status-card, .ask-card, .ask-item, .footer { font-size: 13px; }
-    .purpose-box .box-head, .section-title, .key-point .kp-title, .ask-card h3, .data-card .card-label { font-size: 15px; }
-    .data-card, .key-point, .status-card, .ask-card { page-break-inside: avoid; }
+    .attr-line, .key-point, .status-card, .ask-card, .data-card, .data-note, .data-row, .footer { font-size: 13px; }
+    .section-title, .key-point .kp-title, .ask-card h3 { font-size: 15px; }
+    .key-point, .status-card, .ask-card, .data-card { page-break-inside: avoid; }
   }
 </style>
 </head>
@@ -276,87 +261,77 @@
 <div class="container">
 
   <div class="top-bar">
-    <button class="btn btn-print" onclick="window.print()">🖨️ 列印／存成 A4 PDF</button>
-    <a href="mom-report.html?v=20261202b" class="btn btn-full" target="_blank">📄 查看完整檢查數據附件</a>
+    <button class="btn" onclick="window.print()">🖨️ 列印／存成 A4 PDF</button>
   </div>
 
   <div class="header">
-    <div class="to-badge">羅東博愛醫院 劉競雄醫師醫療團隊 ＆ 失智個案管理師 參考簡報</div>
-    <h1>陳李美玉女士｜標靶新藥觀念核對 暨 高強度非藥物刺激資源協尋</h1>
-    <div class="patient-box">
-      <div class="attr-line"><strong>個案姓名：</strong>陳李美玉（78 歲，羅東博愛病歷號 <code>0304828</code>）</div>
-      <div class="attr-line"><strong>臨床分期：</strong>輕度阿茲海默症（<code>CDR = 1.0</code>、<code>MMSE = 16</code>）</div>
-      <div class="attr-line"><strong>長照等級：</strong><code>CMS 第 3 級</code></div>
-    </div>
+    <div class="to-badge">羅東博愛醫院 劉競雄醫師醫療團隊 ＆ 失智個案管理師 請益簡報</div>
+    <h1>標靶新藥雙軌策略：高強度日常刺激資源協尋 暨 特診筆記數值核對</h1>
   </div>
 
-  <div class="purpose-box">
-    <div class="box-head">📌 這份簡報想請教兩件事情：</div>
-    <div class="attr-line"><strong>1. 核對檢查數據與觀念正確性：</strong>確認我們整理的檢驗數值與「標靶新藥＋高強度刺激」觀念是否正確。</div>
-    <div class="attr-line"><strong>2. 協助過濾與媒合資源：</strong>新藥前置檢查已完成，但我們尚未找到真正高互動、高強度的日常刺激場域，懇請協助預先篩選，避免家屬盲目奔波。</div>
-  </div>
-
-  <!-- 第一部分：數據核對與家屬初衷 -->
-  <div class="section-title">一、檢查數據核對與我們的治療初衷</div>
-
-  <div class="data-card">
-    <div class="card-label">媽媽關鍵檢查數值與用藥規劃（如有誤請指正）</div>
-    <div class="attr-line"><strong>類澱粉正子造影（PET）：</strong><code>Centiloid 66.9</code>（陽性確診）</div>
-    <div class="attr-line"><strong>血液 p-tau217 蛋白：</strong><code>1.030 pg/mL</code>（高於標準切點 0.63）</div>
-    <div class="attr-line"><strong>ApoE 基因型：</strong><code>&epsilon;3 / &epsilon;3</code>（非帶原，腦水腫風險最低約 5.4%）</div>
-    <div class="attr-line"><strong>腦部 3T MRI 安全評估：</strong>微出血點 <code>0 顆</code></div>
-    <div class="attr-line"><strong>腦部深部白質病變：</strong><code>Fazekas 2 分</code>（中度小血管退化）</div>
-    <div class="attr-line"><strong>標靶新藥規劃：</strong>日本<strong>「樂意保（Leqembi）」</strong>（每 2 週施打 2 支，半年優免約 40.5 萬；1.5 年約 120 至 150 萬），規劃先施打半年觀察安全性，後續以血液 <code>p-tau217</code> 追蹤。</div>
-  </div>
+  <!-- 第一部分：為什麼要媒合日常刺激（初衷＋現況瓶頸） -->
+  <div class="section-title first">一、為什麼我們急需媒合「高強度日常刺激場域」？</div>
 
   <div class="key-point">
-    <div class="kp-title">🎯 家屬的初衷：希望將媽媽目前的狀態盡量維持 4 到 5 年</div>
-    <div class="attr-line"><strong>「防漏水 ＋ 重新加固粉刷」雙軌概念：</strong>我們把打標靶新藥視為<strong>「止住源頭漏水、清除斑塊」</strong>，而日常高強度的身心刺激與運動則是<strong>「加固樑柱、重新粉刷活化」</strong>。</div>
-    <div class="attr-line"><strong>單打藥不符合初衷效益：</strong>我們明白即使清完腦內斑塊，若媽媽平時沒有持續接受高強度新刺激，可能<strong>頂多只能延長 3 到 4 個月就繼續退化下去</strong>；花費 150 萬元卻只能多撐三、四個月，並非我們的初衷，因此一定要搭配夠強、夠久的身心刺激。</div>
+    <div class="kp-title">🎯 家屬的初衷：「防漏水 ＋ 重新加固粉刷」雙軌並行</div>
+    <div class="attr-line"><strong>1. 極大化延緩退化效益：</strong>目前標靶新藥前置檢查皆已完成，我們希望能盡最大努力將媽媽的輕度自理品質拉長到最多年數。</div>
+    <div class="attr-line"><strong>2. 單打藥不符合初衷：</strong>打標靶新藥就像<strong>「止住源頭漏水、清除斑塊」</strong>，而日常高強度的身心刺激與運動則是<strong>「加固樑柱、重新粉刷活化」</strong>。我們明白若清完斑塊後平時缺乏足夠的新刺激，可能<strong>頂多只延長 3 到 4 個月就繼續退化下去</strong>；花費 150 萬元卻只多撐三、四個月並非我們的初衷，因此務必要有高強度的日常刺激搭配。</div>
   </div>
 
-  <!-- 第二部分：現有服務為何不夠 -->
-  <div class="section-title">二、目前已用過與實地看過的方案（為何刺激量皆不足）</div>
-
   <div class="status-card">
-    <div class="attr-line"><strong>1. 媽媽作息前提：</strong>能自行走路自理，<strong>平時完全沒有睡午覺習慣</strong>；不希望把白天寶貴時間浪費在「等吃飯與睡午覺」。</div>
+    <strong>&bull; 媽媽作息前提：</strong>能自行走路自理，<strong>平時完全沒有睡午覺習慣</strong>；我們不希望把白天寶貴時間耗在「等吃飯與睡午覺」。
   </div>
   <div class="status-card">
-    <div class="attr-line"><strong>2. 現有居家長照服務（早晚各 1 次、每次 30 分鐘）：</strong>互動雖不錯，但<strong>每次僅 30 分鐘實在太短</strong>，無法達到高強度與持久的刺激，清完斑塊後仍可能很快衰退。</div>
+    <strong>&bull; 現有早晚居服（各 30 分鐘）：</strong>互動雖不錯，但<strong>每次僅 30 分鐘實在太短</strong>，無法達到高強度與持久的刺激。
   </div>
   <div class="status-card">
-    <div class="attr-line"><strong>3. 居家「到宅復能」（先前已使用過）：</strong>實務上約<strong>半個月至一個月才能來 1 次</strong>，頻率與總時數遠遠不夠。</div>
+    <strong>&bull; 居家到宅復能（先前已用過）：</strong>實務上約<strong>半個月至一個月才來 1 次</strong>，總時數遠遠不夠。
   </div>
   <div class="status-card">
-    <div class="attr-line"><strong>4. 博愛「樹林失智據點」：</strong>週一至週五早上的高互動桌遊課<strong>已額滿</strong>；目前僅排到週一、週三下午，偏低強度、各自活動，復能強度不足。</div>
+    <strong>&bull; 博愛「樹林失智據點」：</strong>週一至週五早上的高互動桌遊課<strong>已全滿</strong>；目前只排到週一、週三下午，偏各自活動、強度不足。
   </div>
   <div class="status-card">
-    <div class="attr-line"><strong>5. 實地看「瑪利亞日照」：</strong>偏向家屬喘息托顧（座位拉很開做椅子操、10:30 備餐、12:00 前午睡），人際交流與心肺肌力刺激不足。除非日照課程真能符合高刺激需求，否則不一定要去日照。</div>
+    <strong>&bull; 實地看過一般日照（如瑪利亞）：</strong>偏喘息看顧（坐很開做椅子操、10:30 備餐、12:00 前午睡），交流與體能刺激不足。
   </div>
 
-  <!-- 第三部分：懇請個管師協助過濾與綜合評估 -->
-  <div class="section-title ask">三、懇請個管師發揮專業，協助過濾與綜合評估以下場域</div>
+  <!-- 第二部分：濃縮後的 3 個核心請益問題 -->
+  <div class="section-title ask">二、懇請發揮專業協助媒合與評估之 3 個重點問題</div>
 
   <div class="ask-card">
-    <h3>方向 1｜除了已滿班的「樹林據點上午班」，還有哪些高互動據點或院內場域？</h3>
-    <div class="ask-item"><strong>&bull; 博愛院內「活力學苑」：</strong>據悉體適能、肌力與有氧訓練比重較高，且在醫院內有專業教練或醫護人員在旁把關，我們完全不排斥，請問適合媽媽參加嗎？博愛本身還有其他類似的高互動場所嗎？</div>
-    <div class="ask-item"><strong>&bull; 天主教「北成天主堂銀髮健康中心」：</strong>請問您了解那邊的實際互動與體能強度嗎？是否適合媽媽？</div>
-    <div class="ask-item"><strong>&bull; 其他推薦據點：</strong>除了樹林據點一至五早上以外，羅東還有哪裡有適合輕度失智的高互動上午課程？</div>
+    <h3>1. 博愛院內「活力學苑」與體系內高互動時段媒合</h3>
+    <div class="attr-line">請問能否協助評估轉介博愛院內<strong>「活力學苑（銀髮健身俱樂部）」</strong>（有專業教練與醫護把關的肌力、有氧與反應訓練）？此外，博愛院內或體系內（含<strong>樹林據點上午高互動班候補</strong>，或鄰近據點）還有沒有適合輕度失智、高互動且不睡午覺的名額可排？</div>
   </div>
 
   <div class="ask-card">
-    <h3>方向 2｜日照中心預先過濾（有位子、排得到、且課程夠強才考慮）</h3>
-    <div class="ask-item"><strong>&bull; 聖母醫院 7 樓「樂智」與 1 樓「樂活」日照：</strong>請問您熟悉或參觀過嗎？更重要的是——<strong>那邊現在還有沒有位置、好不好排？</strong>（若流動性極低、根本排不到，即使課程再好對我們目前也無實質幫助。）</div>
-    <div class="ask-item"><strong>&bull; 老康泰／老福泰／老吉泰系列：</strong>請問您熟悉這三間嗎？是否有真正高互動輕度班，還是與瑪利亞類似偏喘息托顧？</div>
+    <h3>2. 樹林失智據點帶班老師的第一手觀察回饋</h3>
+    <div class="attr-line">媽媽目前週一、週三下午在樹林據點上課，能否請您協助向現場帶班老師了解：媽媽實際在班上的參與反應如何？老師觀察哪一類型的活動最能引起她的動機與互動？</div>
   </div>
 
   <div class="ask-card">
-    <h3>方向 3｜醫療復健結合運動教練／物理治療中心綜合評估</h3>
-    <div class="ask-item"><strong>&bull; PURE 大夫骨科復健診所 ＋ 2、3 樓健身中心</strong>（羅東後火車站旁白色建築，光榮路 363 號）：請問您對這裡熟悉嗎？</div>
-    <div class="ask-item"><strong>&bull; 康飛運醫物理治療所</strong>（純精路一段與南門路口附近，純精路一段 195 號）：這種結合「物理治療＋運動治療教練」的模式，適不適合媽媽過去訓練？</div>
+    <h3>3. 門診輕度病友的「實戰口碑場域」推薦</h3>
+    <div class="attr-line">在劉競雄醫師門診其他與媽媽類似（輕度、能走動自理、不睡午覺、覺得一般日照與 30 分鐘居服太弱）的個案中，目前家屬實際去過、回饋互動與體能刺激最好、長輩最待得住的羅東場域（無論據點、半日課程或運動復能中心）是哪幾間？</div>
   </div>
 
-  <div class="footer">陳李美玉女士家屬 敬上 ｜ 整理日期：2026年12月02日</div>
+  <!-- 第三部分：集中在最下方的特診筆記數據核對 -->
+  <div class="section-title check">三、附錄核對：11/26 特診家屬手抄筆記數值 Double Check</div>
+
+  <div class="data-card">
+    <div class="data-note">
+      <strong>📝 懇請協助確認：</strong>因 11/26 特診當天各項報告主要以口頭說明、由家屬手抄紀錄，擔心筆記有誤看或漏記之處，懇請協助調閱系統核對以下數值是否正確：
+    </div>
+    <div class="data-row"><strong>臨床失智分期：</strong>輕度阿茲海默症（<code>CDR = 1.0</code>）</div>
+    <div class="data-row"><strong>簡易心智量表：</strong><code>MMSE = 16 分</code></div>
+    <div class="data-row"><strong>類澱粉正子造影（PET）：</strong><code>Centiloid 66.9 分</code>（陽性確診）</div>
+    <div class="data-row"><strong>血液 p-tau217 蛋白：</strong><code>1.030 pg/mL</code>（高於標準切點 0.63）</div>
+    <div class="data-row"><strong>ApoE 基因型：</strong><code>&epsilon;3 / &epsilon;3</code>（非帶原，腦水腫風險最低約 5.4%）</div>
+    <div class="data-row"><strong>腦部 3T MRI 安全評估：</strong>微出血點 <code>0 顆</code>（無給藥禁忌症）</div>
+    <div class="data-row"><strong>腦部深部白質病變：</strong><code>Fazekas 2 分</code>（中度小血管退化）</div>
+    <div class="data-row"><strong>頸動脈超音波：</strong>雙側血流正常（內中膜厚度 <code>IMT = 0.83 mm</code>）</div>
+    <div class="data-row"><strong>標靶新藥規劃：</strong>日本「樂意保（Leqembi）」，每 2 週施打 2 支（半年優免約 40.5 萬；1.5 年約 120 至 150 萬），規劃先施打半年觀察安全性，後續以血液 <code>p-tau217</code> 追蹤</div>
+    <div class="data-row"><strong>目前長照失能等級：</strong><code>CMS 第 3 級</code></div>
+  </div>
+
+  <div class="footer">家屬 敬上 ｜ 整理日期：2026年12月02日</div>
 
 </div>
 
