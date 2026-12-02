@@ -38,7 +38,7 @@
     padding: 20px 14px;
   }
   .container {
-    max-width: 880px;
+    max-width: 900px;
     margin: 0 auto;
     background: #ffffff;
     padding: 34px 38px;
@@ -95,11 +95,11 @@
     padding: 12px 18px;
     border-radius: 4px;
     margin-top: 14px;
-    font-size: 16.5px;
+    font-size: 16px;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 8px 20px;
+    gap: 8px 18px;
   }
   .section-title {
     font-size: 19px;
@@ -108,8 +108,13 @@
     background: #edf2f7;
     border-left: 5px solid #1a5276;
     padding: 8px 14px;
-    margin: 24px 0 12px 0;
+    margin: 26px 0 12px 0;
     border-radius: 0 4px 4px 0;
+  }
+  .section-title.mechanism-title {
+    color: #4c1d95;
+    background: #f5f3ff;
+    border-left-color: #6d28d9;
   }
   .section-title.alert-title {
     color: #991b1b;
@@ -172,6 +177,31 @@
     border-radius: 4px;
     font-weight: bold;
   }
+  .badge-info {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    font-size: 13.5px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+  }
+  .mechanism-box {
+    background: #faf5ff;
+    border: 1.5px solid #d8b4fe;
+    border-left: 6px solid #7c3aed;
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  .mechanism-box .box-title {
+    font-weight: 800;
+    color: #5b21b6;
+    font-size: 17.5px;
+    margin-bottom: 8px;
+  }
   .warning-box {
     background: #fef2f2;
     border: 1.5px solid #fca5a5;
@@ -179,13 +209,13 @@
     border-radius: 6px;
     padding: 16px 20px;
     margin-bottom: 16px;
-    font-size: 16.5px;
+    font-size: 16px;
     line-height: 1.7;
   }
   .warning-box .box-title {
     font-weight: 800;
     color: #991b1b;
-    font-size: 18px;
+    font-size: 17.5px;
     margin-bottom: 8px;
   }
   .dual-box {
@@ -193,34 +223,20 @@
     border: 1.5px solid #6ee7b7;
     border-left: 6px solid #059669;
     border-radius: 6px;
-    padding: 16px 20px;
+    padding: 15px 19px;
     margin-bottom: 16px;
-    font-size: 16.5px;
+    font-size: 16px;
     line-height: 1.7;
   }
   .dual-box .box-title {
     font-weight: 800;
     color: #065f46;
-    font-size: 18px;
-    margin-bottom: 8px;
-  }
-  .highlight-box {
-    background: #ffffff;
-    border: 1.5px solid #cbd5e1;
-    border-radius: 6px;
-    padding: 15px 19px;
-    margin-bottom: 16px;
-    font-size: 16px;
-    line-height: 1.65;
-  }
-  .box-title {
-    font-weight: bold;
-    color: #922b21;
-    font-size: 17px;
-    margin-bottom: 8px;
+    font-size: 17.5px;
+    margin-bottom: 6px;
   }
   .strategy-box {
     background: #fef9e7;
+    border: 1px solid #fde68a;
     border-left: 5px solid #f39c12;
     padding: 15px 19px;
     margin-bottom: 16px;
@@ -340,8 +356,8 @@
     body {
       background: #fff;
       padding: 0;
-      font-size: 12px;
-      line-height: 1.45;
+      font-size: 11.5px;
+      line-height: 1.42;
     }
     .container {
       max-width: 100%;
@@ -354,22 +370,22 @@
     }
     h1 { font-size: 16.5px; margin-bottom: 4px; }
     .subtitle { font-size: 10.5px; }
-    .patient-banner { font-size: 12px; padding: 6px 10px; margin-top: 6px; }
-    .section-title { font-size: 13px; margin: 11px 0 6px 0; padding: 4px 8px; page-break-after: avoid; }
-    table { font-size: 11.5px; margin-bottom: 8px; page-break-inside: avoid; }
-    th, td { padding: 4.5px 7px; line-height: 1.38; }
-    .badge-pass, .badge-caution, .badge-danger { font-size: 10.5px; padding: 1px 5px; }
-    .warning-box, .dual-box, .highlight-box, .strategy-box {
-      font-size: 11.5px;
-      padding: 8px 11px;
-      margin-bottom: 8px;
-      line-height: 1.45;
+    .patient-banner { font-size: 11.5px; padding: 6px 10px; margin-top: 6px; }
+    .section-title { font-size: 12.8px; margin: 10px 0 6px 0; padding: 4px 8px; page-break-after: avoid; }
+    table { font-size: 11.2px; margin-bottom: 8px; page-break-inside: avoid; }
+    th, td { padding: 4.5px 7px; line-height: 1.36; }
+    .badge-pass, .badge-caution, .badge-danger, .badge-info { font-size: 10px; padding: 1px 5px; }
+    .mechanism-box, .warning-box, .dual-box, .strategy-box {
+      font-size: 11.2px;
+      padding: 7px 10px;
+      margin-bottom: 7px;
+      line-height: 1.42;
       page-break-inside: avoid;
     }
-    .warning-box .box-title, .dual-box .box-title, .box-title { font-size: 12.5px; margin-bottom: 4px; }
+    .mechanism-box .box-title, .warning-box .box-title, .dual-box .box-title { font-size: 12px; margin-bottom: 4px; }
     .expectation-grid { gap: 8px; margin-bottom: 8px; page-break-inside: avoid; }
-    .exp-card { font-size: 11.2px; padding: 7px 10px; line-height: 1.42; }
-    .exp-card h4 { font-size: 12px; margin-bottom: 4px; }
+    .exp-card { font-size: 11px; padding: 7px 9px; line-height: 1.4; }
+    .exp-card h4 { font-size: 11.8px; margin-bottom: 4px; }
     .footer { font-size: 10px; margin-top: 8px; padding-top: 4px; }
     .page-break { page-break-before: always; }
   }
@@ -395,37 +411,122 @@
 
   <!-- 頂端快捷列 -->
   <div class="top-actions">
-    <a href="mom-report.pdf?v=20261201" class="action-btn btn-pdf" target="_blank">📥 下載／列印 高解析 A4 醫學報告 PDF</a>
-    <a href="mom-daycare.html?v=20261202c" class="action-btn btn-daycare">🏫 前往查看：羅東 7 間日照與銀髮中心評估總表</a>
+    <a href="mom-report.pdf?v=20261202d" class="action-btn btn-pdf" target="_blank">📥 下載／列印 高解析 A4 醫學報告 PDF</a>
+    <a href="mom-daycare.html?v=20261202d" class="action-btn btn-daycare">🏫 前往查看：羅東 7 間日照與銀髮中心評估總表</a>
   </div>
 
   <!-- 檔頭抬頭 -->
   <div class="header">
     <h1>陳李美玉 女士 阿茲海默標靶新藥與日照雙軌並行綜合評估報告</h1>
-    <div class="subtitle">羅東博愛醫院 神經內科 劉競雄 醫師 特診評估 ｜ 修訂日期：2026年12月01日（雙軌策略結案版）</div>
+    <div class="subtitle">羅東博愛醫院 神經內科 劉競雄 醫師 特診評估 ｜ 修訂日期：2026年12月02日（病理與藥物分工整合精簡版）</div>
     <div class="patient-banner">
-      <span><strong>受檢病患：</strong>陳李美玉 女士 (78歲，36年次)</span>
-      <span><strong>博愛病歷號碼：</strong>0304828</span>
-      <span><strong>臨床分期：</strong>CDR = 1.0 級 (輕度失智) ｜ MMSE = 16 分</span>
+      <span><strong>受檢長輩：</strong>陳李美玉 女士 (78歲)</span>
+      <span><strong>博愛病歷號：</strong>0304828</span>
+      <span><strong>臨床分期：</strong>CDR = 1.0 (輕度) ｜ MMSE = 16</span>
+      <span><strong>現服口服藥：</strong>愛憶欣</span>
     </div>
   </div>
 
-  <!-- 核心修正單元：反過度樂觀與雙軌並行結論 -->
-  <div class="section-title alert-title">🚨 【家庭決策核心共識】切勿過度樂觀！標靶新藥與日照高頻刺激必須「雙軌並行」</div>
+  <!-- 第一單元：先看客觀證據 -->
+  <div class="section-title">一、現況檢查總結：100% 確診阿茲海默症，符合標靶給藥安全綠燈</div>
+  <table>
+    <tr>
+      <th style="width: 25%;">檢查項目</th>
+      <th style="width: 24%;">檢驗結果與判定</th>
+      <th style="width: 51%;">白話醫學意義與決策重點</th>
+    </tr>
+    <tr>
+      <td><strong>類澱粉正子造影 (PET)</strong><br><span style="color:#64748b; font-size:14px;">(11/18 自費顯影掃描)</span></td>
+      <td><strong>Centiloid: 66.9 分</strong><br><span class="badge-pass">陽性確診</span></td>
+      <td><strong>100% 確診典型阿茲海默症</strong>。腦內斑塊屬中度堆積（略低於試驗平均 77 至 78 分），符合標靶清除資格，終身確立診斷。</td>
+    </tr>
+    <tr>
+      <td><strong>血液 p-tau217 蛋白</strong><br><span style="color:#64748b; font-size:14px;">(10/28 抽血檢測)</span></td>
+      <td><strong>1.030 pg/mL</strong><br><span class="badge-danger">高風險（病理活躍）</span></td>
+      <td>遠超標準切點 0.63。代表<strong>下游神經纏結已啟動蔓延</strong>，不能只靠清斑塊，必須同步搭配日常高頻刺激才能踩穩煞車。</td>
+    </tr>
+    <tr>
+      <td><strong>臨床失智評估 (CDR)</strong><br><span style="color:#64748b; font-size:14px;">(亞東與博愛神內)</span></td>
+      <td><strong>CDR = 1.0 級</strong><br><strong>MMSE = 16 分</strong></td>
+      <td><strong>黃金治療窗口期（輕度失智）</strong>！一旦退化至中重度即無法施打標靶藥，需趁仍有自理能力時盡早介入。</td>
+    </tr>
+    <tr>
+      <td><strong>ApoE 基因型分析</strong><br><span style="color:#64748b; font-size:14px;">(10/28 DNA 檢測)</span></td>
+      <td><strong>&epsilon;3 / &epsilon;3</strong><br><span class="badge-pass">非帶原 最安全體質</span></td>
+      <td>未帶高風險 &epsilon;4 基因，施打日本樂意保引發腦水腫（ARIA）機率為全體最低（<strong>僅約 5.4%</strong>），安全性極佳。</td>
+    </tr>
+    <tr>
+      <td><strong>腦部 3T 高階 MRI</strong><br><span style="color:#64748b; font-size:14px;">(11/04 博愛放射科)</span></td>
+      <td><strong>微出血點：0 顆</strong><br><span class="badge-pass">完全無給藥禁忌</span></td>
+      <td>微出血與表層鐵質沉著皆為陰性（安全上限為 4 顆），放射科報告正式確認無標靶用藥禁忌症。</td>
+    </tr>
+    <tr>
+      <td><strong>白質病變與頸動脈</strong><br><span style="color:#64748b; font-size:14px;">(MRI ＋ 11/26 超音波)</span></td>
+      <td><strong>Fazekas = 2 分</strong><br><span class="badge-caution">深部小血管退化</span></td>
+      <td>頸部大動脈血流正常免手術，但<strong>腦內深部小血管有中度硬化痕跡</strong>——支持選用溫和的樂意保，且須靠運動與控三高保護微血管。</td>
+    </tr>
+  </table>
+
+  <!-- 第二單元：白話秒懂病理與四大治療分工（本次核心整合） -->
+  <div class="section-title mechanism-title">二、白話秒懂：腦內發生什麼事？口服藥、標靶針與日照差在哪？</div>
+  
+  <div class="mechanism-box">
+    <div class="box-title">💡 關鍵解惑：毒蛋白不會細胞分裂，死掉的腦區又救不回來，打掉斑塊有意義嗎？</div>
+    <div>
+      1. <strong>「游離小團塊」最毒，「大斑塊」像毒蜂窩會骨牌擴散</strong>：大腦每天代謝都會切出單顆無害的類澱粉蛋白；當排水變慢，幾十顆黏成<strong>「半游離小團塊（原纖維）」</strong>到處漂流時毒性最強，會直接卡死記憶神經接點！最後堆成<strong>「大斑塊」</strong>雖不會自我分裂，但它像「結晶種子」，好蛋白一碰到就被帶壞黏上去，更會點燃下游 <strong>Tau 蛋白</strong>順著神經網路燒向語言、認人與自理腦區。<br>
+      2. <strong>打藥的意義是「搶救半暈神經 ＋ 滅火保住森林」</strong>：徹底壞死的細胞確實無法復活（所以打針<strong>不會變回生病前</strong>）；但清掉毒素能讓周邊「被毒暈休眠」的神經恢復通電，更重要的是<strong>拆掉毒蜂窩、減緩火勢蔓延（早期平均減緩退化約 27%）</strong>。<br>
+      3. <strong>日本「樂意保」vs 美國「欣智樂」差異</strong>：美國欣智樂專鏟已成形的硬斑塊；<strong>日本樂意保則專門優先攔截最毒的「游離原纖維（流竄小團塊）」並溫和清斑塊</strong>，水腫率最低，最適合保護媽媽的小血管。
+    </div>
+  </div>
+
+  <table>
+    <tr>
+      <th style="width: 21%;">治療方式</th>
+      <th style="width: 15%;">給藥途徑</th>
+      <th style="width: 22%;">白話角色（電話網比喻）</th>
+      <th style="width: 12%;">清斑塊？</th>
+      <th style="width: 30%;">實際發揮功效與注意事項</th>
+    </tr>
+    <tr>
+      <td><strong>愛憶欣 (Aricept)</strong><br><span class="badge-info">目前每天在吃</span></td>
+      <td>每日口服藥<br><span style="color:#64748b; font-size:13.5px;">(輕至中度)</span></td>
+      <td><strong>電話訊號強波器</strong><br><span style="color:#64748b; font-size:13.5px;">(把通話音量調大)</span></td>
+      <td>❌ <strong>不會</strong></td>
+      <td>減少傳令兵被回收，讓現存活神經「講話變大聲」，維持專注與日常反應。<strong>打標靶針期間仍須繼續吃，擅自停藥反應會明顯退步！</strong></td>
+    </tr>
+    <tr>
+      <td><strong>憶必佳 (Ebixa)</strong><br><span style="color:#64748b; font-size:13.5px;">未來中重度備用</span></td>
+      <td>每日口服藥<br><span style="color:#64748b; font-size:13.5px;">(中至重度)</span></td>
+      <td><strong>防漏電穩壓器</strong><br><span style="color:#64748b; font-size:13.5px;">(濾除雜訊防燒壞)</span></td>
+      <td>❌ <strong>不會</strong></td>
+      <td>未來若退化至中重度、受損神經亂漏電產生雜訊時使用；可減少腦內混亂焦躁，並保護殘存神經不過載燒壞。</td>
+    </tr>
+    <tr>
+      <td><strong>日本 樂意保</strong><br><span class="badge-pass">評估中標靶藥</span></td>
+      <td>每 2 週點滴<br><span style="color:#64748b; font-size:13.5px;">(限輕度窗口)</span></td>
+      <td><strong>清毒滅火大隊</strong><br><span style="color:#64748b; font-size:13.5px;">(抓游離毒＋清斑塊)</span></td>
+      <td>⭕ <strong>會！</strong></td>
+      <td>從源頭搬走游離毒蛋白與斑塊，減緩神經繼續被毒斷（踩煞車）；但<strong>本身不放大訊號</strong>，必須搭配口服藥與日常刺激。</td>
+    </tr>
+    <tr>
+      <td><strong>日照／銀髮中心</strong><br><span class="badge-pass">日常復能核心</span></td>
+      <td>白天上課互動<br><span style="color:#64748b; font-size:13.5px;">(社交與體能)</span></td>
+      <td><strong>修路工程隊＋施肥</strong><br><span style="color:#64748b; font-size:13.5px;">(加蓋替代道路)</span></td>
+      <td>❌ <strong>不會</strong></td>
+      <td>訓練<strong>未受損的健康腦區</strong>長出新連線代償記憶，並分泌天然肥料（BDNF）活化邊緣休眠神經、防止用進廢退並保護小血管。</td>
+    </tr>
+  </table>
+
+  <!-- 頁面分隔 (列印時保持版面整齊) -->
+  <div class="page-break"></div>
+
+  <!-- 第三單元：雙軌並行核心決策與務實預期 -->
+  <div class="section-title alert-title">三、家庭核心共識：切勿過度樂觀！「標靶清毒 ＋ 日常高頻刺激」必須雙軌並行</div>
   <div class="warning-box">
-    <div class="box-title">為什麼「只打標靶藥、卻不增加日常大腦刺激」並不符合效益？</div>
+    <div class="box-title">為什麼「只花錢打標靶針、卻讓媽媽待在家裡少互動」不符合效益？</div>
     <div>
-      1. <strong>勿將「斑塊清乾淨」誤當成「失智完全停止」</strong>：類澱粉斑塊清除後需 3 到 5 年才會重新堆積，這是「生物影像時間」，<strong>不等於臨床功能能凍結 3 到 5 年</strong>。退化速度不能只看腦內斑塊與 p-tau217 指標，<strong>更取決於大腦是否持續、頻繁接受到新的認知、社交與體能刺激</strong>，以及深部小血管（媽媽已有 Fazekas 2 分白質病變）有沒有被保護。<br>
-      2. <strong>單打藥的真實下限風險（僅 4 到 6 個月）</strong>：Clarity AD 18 個月雙盲實測延緩約 4 到 6 個月（持續治療至 4 年累積約延緩 1 年）。若花了 120 至 150 萬元清掉腦內類澱粉蛋白與游離原纖維毒素，媽媽平時卻仍維持待在家中缺乏互動與運動的舊習慣，大腦依舊會因廢用與小血管退化而快速下滑，<strong>實際體感頂多撐 4 到 6 個月</strong>，屬於治標不治本，並不符合醫療投資效益。<br>
-      3. <strong>結論定調：兩者缺一不可</strong>——<strong>標靶新藥要打（負責清除既有病原），也一定要同步搭配日照中心的長期頻繁刺激與運動（負責拉高大腦認知儲備、守護小血管與情緒活力）</strong>。
-    </div>
-  </div>
-
-  <div class="dual-box">
-    <div class="box-title">🎯 執行戰略：先測試施打半年樂意保（約 40.5 萬）＋ 同步啟動日照中心長期活動</div>
-    <div>
-      &bull; <strong>階段實測（半年檢核）</strong>：以衛采原廠半年專案（約 40.5 萬元）為第一階段，重點驗證<strong>前半年最高風險期之安全性（腦水腫監測）</strong>與每兩週跑博愛打點滴的身心耐受度，滿 1 年再抽血驗 <strong>p-tau217（8,000 元）</strong> 決定後續療程或轉為國際趨勢之「每月一次維持劑量」。<br>
-      &bull; <strong>同步護血管（對抗 Fazekas 2 分）</strong>：配合神經內科嚴格控管血壓（避免 7 月紀錄中收縮壓起伏至 143 至 147）與血脂，搭配規律肌力與有氧活動嚴防跌倒。
+      &bull; <strong>釐清「3 到 5 年」與「4 到 6 個月」的落差</strong>：斑塊清乾淨後需 3 到 5 年才重新堆積，但這不等於失智會停止 3 到 5 年。因為樂意保只負責「滅火清毒」，不會幫大腦鋪新路或修補 Fazekas 2 分的小血管。<br>
+      &bull; <strong>單打藥體感有限，雙軌才能發揮價值</strong>：臨床試驗單靠標靶藥 18 個月平均延緩約 <strong>4 到 6 個月</strong>（持續用藥 4 年累積約 1 年）。若花了上百萬打針，媽媽平時卻待在家裡缺乏新刺激與運動，大腦仍會因「廢用退化」快速下滑；唯有<strong>「打樂意保壓住底層毒素 ＋ 去銀髮／日照中心高頻互動護血管」</strong>雙管齊下，才能真正守住輕度自理品質。
     </div>
   </div>
 
@@ -433,146 +534,76 @@
     <div class="exp-card limit">
       <h4>⚠️ 務實心理預期：半年內「不會」發生的事</h4>
       <ul>
-        <li><strong>前 6 個月肉眼幾乎看不出藥效</strong>（臨床分數此時才剛開始分岔），切勿以「沒變聰明」誤判藥物無效。</li>
-        <li><strong>幾乎無法恢復「主動規劃與時間排程」</strong>（如自己看時鐘記得拜拜、主動盤點家事並張羅行程），因前額葉啟動迴路已受損。</li>
+        <li><strong>前 6 個月肉眼幾乎看不出標靶藥效</strong>（因為它不放大訊號），切勿以「沒變聰明」誤判無效。</li>
+        <li><strong>無法恢復「主動規劃與看時間張羅家務」</strong>，因前額葉主動啟動迴路已受損。</li>
       </ul>
     </div>
     <div class="exp-card gain">
       <h4>🌱 雙軌並行下「最有機會看到」的正向改變</h4>
       <ul>
-        <li><strong>「被動啟動」變順暢</strong>：媽媽過去很能幹，舊技能仍在；日照老師與同儕可擔任外掛啟動按鈕，有人帶就能做得很好。</li>
-        <li><strong>白天眼神光彩、對話意願與睡眠節奏回溫</strong>（90% 來自日照刺激），並由標靶藥在底層拉長中長期的輕度自理保護期。</li>
+        <li><strong>「有人帶就能做得好」</strong>：媽媽舊技能仍在，中心老師與同儕可當外掛開關，解決在家淡漠不動的問題。</li>
+        <li><strong>白天眼神光彩、對話反應與睡眠節奏穩定</strong>（主要來自日常活動刺激），底層由樂意保拉長自理年限。</li>
       </ul>
     </div>
   </div>
 
-  <!-- 第一單元：重要指標項目 -->
-  <div class="section-title">一、媽媽全套關鍵醫療數據總表：Centiloid 66.9 分（100% 確診阿茲海默症）</div>
-  <table>
-    <tr>
-      <th style="width: 26%;">檢查項目與來源</th>
-      <th style="width: 24%;">檢查數值與判定</th>
-      <th style="width: 50%;">臨床醫學意義與雙軌決策解讀</th>
-    </tr>
-    <tr>
-      <td><strong>類澱粉正子造影 (PET)</strong><br><span style="color:#64748b; font-size:14px;">(11/18 NeuraCeq 自費)</span></td>
-      <td><strong>Centiloid: 66.9 分</strong><br><span class="badge-pass">陽性確診</span></td>
-      <td><strong>100% 確定為阿茲海默症</strong>。斑塊負荷屬中度（略低於臨床試驗平均 77 至 78 分），完全符合標靶清除適應症，病歷終身確立。</td>
-    </tr>
-    <tr>
-      <td><strong>血液 p-tau217 蛋白</strong><br><span style="color:#64748b; font-size:14px;">(10/28 抽血 / 大安聯合)</span></td>
-      <td><strong>1.030 pg/mL</strong><br><span class="badge-danger">陽性（病理活躍）</span></td>
-      <td>遠高於標準切點 0.63 pg/mL。代表<strong>下游 Tau 蛋白纏結已處於活躍期</strong>，無法只靠單一清斑塊藥物就完全煞車，必須同步搭配高頻生活刺激。</td>
-    </tr>
-    <tr>
-      <td><strong>臨床失智評估 (CDR)</strong><br><span style="color:#64748b; font-size:14px;">(亞東與博愛神內評鑑)</span></td>
-      <td><strong>CDR = 1.0 級</strong><br><strong>MMSE = 16 分</strong></td>
-      <td><strong>黃金治療窗口期（輕度失智）</strong>！跨入中重度即無法施打。因已非極輕度（MCI），剩餘可守功能區間較窄，需盡早雙軌介入（12/03 心理衡鑑確認精確基準）。</td>
-    </tr>
-    <tr>
-      <td><strong>ApoE 基因型分析</strong><br><span style="color:#64748b; font-size:14px;">(10/28 博愛自費DNA)</span></td>
-      <td><strong>&epsilon;3 / &epsilon;3</strong><br><span class="badge-pass">非帶原 最安全體質</span></td>
-      <td><strong>未帶有高風險 &epsilon;4 基因</strong>。腦水腫／微出血（ARIA）風險為全體病患最低（打樂意保僅約 5.4%），次族群療效表現亦較穩健。</td>
-    </tr>
-    <tr>
-      <td><strong>腦部 3T 高階 MRI</strong><br><span style="color:#64748b; font-size:14px;">(11/04 博愛放射科)</span></td>
-      <td><strong>微出血點：0 顆</strong><br><span class="badge-pass">完全無禁忌症</span></td>
-      <td>專用 SWI 序列確認 Microhemorrhage 與表層鐵質沉著皆為陰性，遠優於安全警戒線（4 顆），官方報告載明無任何給藥禁忌症。</td>
-    </tr>
-    <tr>
-      <td><strong>白質病變 (Fazekas)</strong><br><span style="color:#64748b; font-size:14px;">(11/04 MRI 判讀)</span></td>
-      <td><strong>Fazekas = 2 分</strong><br><span class="badge-caution">中度微血管病變</span></td>
-      <td>大腦深部小血管已有慢性硬化痕跡。一是強烈支持選用<strong>溫和低水腫的樂意保</strong>；二是提醒家屬<strong>標靶藥無法修小血管，必須靠運動與三高控管補位</strong>。</td>
-    </tr>
-    <tr>
-      <td><strong>頸動脈超音波</strong><br><span style="color:#64748b; font-size:14px;">(11/26 劉競雄醫師)</span></td>
-      <td><strong>血流完全正常</strong><br>IMT: 0.83 mm</td>
-      <td>左側內中膜厚度正常（&lt; 0.9 mm），僅 26% 至 38% 輕度斑塊，雙側大動脈供血暢通，完全不需手術或放支架。</td>
-    </tr>
-  </table>
-
-  <!-- 頁面分隔 (列印時第2頁) -->
-  <div class="page-break"></div>
-
-  <!-- 第二單元：核心用藥選定 -->
-  <div class="section-title">二、標靶用藥選定：日本「樂意保 (Leqembi)」專屬處方規格與費用優免</div>
+  <!-- 第四單元：樂意保處方費用與長期省錢監控 -->
+  <div class="section-title">四、日本「樂意保 (Leqembi)」執行方案與省錢驗收機制</div>
   <table>
     <tr>
       <th style="width: 24%;">項目</th>
-      <th style="width: 76%;">日本 衛采／百健：樂意保 (Leqembi / Lecanemab) 具體方案內容</th>
+      <th style="width: 76%;">具體執行規格與家庭財務／安全控管策略</th>
     </tr>
     <tr>
-      <td><strong>研發廠商與機轉</strong></td>
-      <td>日本衛采 (Eisai) ＋ 美國百健 (Biogen)。專利抗體持續清除可溶性早期原纖維 (Protofibrils) 與斑塊毒素，藥性相對溫和。</td>
+      <td><strong>施打規格與頻率</strong></td>
+      <td><strong>每 2 週施打一次</strong>（每年 26 次），每次固定 <strong>2 支</strong>（依媽媽 45 至 50 公斤體重計算），於博愛門診注射室靜脈點滴約 1 小時。</td>
     </tr>
     <tr>
-      <td><strong>施打頻率與耗時</strong></td>
-      <td><strong>每 2 週施打一次</strong>（每年 26 次）。靜脈點滴輸注約 1 小時，於羅東博愛門診注射室執行。</td>
+      <td><strong>第一階段：半年實測</strong></td>
+      <td>單次約 NT$ 27,000 元；半年 13 次原價 48.6 萬，<strong>衛采原廠半年專案優免約 NT$ 405,000 元</strong>（完整 18 個月總藥費預估 120 萬至 150 萬）。<br>
+          👉 <strong>先以半年（40.5 萬）為實測單位</strong>：驗證前半年最高風險期之腦水腫安全性（定期 MRI）與每兩週跑醫院的身心耐受度。</td>
     </tr>
     <tr>
-      <td><strong>施打針數 (支數)</strong></td>
-      <td><strong>每次固定打 2 針（2 支）</strong>。依體重 10mg/kg 計算（媽媽約 45 至 50 公斤），全程固定 2 針不需調升。</td>
+      <td><strong>省錢驗收（不做第2次PET）</strong></td>
+      <td><strong>終生排除重複自費 PET（現省 70,000 元）</strong>！滿 1 年至 1.5 年時改以<strong>抽血驗 p-tau217（約 8,000 元）</strong>觀察是否由 1.030 降至安全區（&lt; 0.40），搭配實際生活表現作為續航依據。</td>
     </tr>
     <tr>
-      <td><strong>費用與半年實測優免</strong></td>
-      <td>&bull; 單次 2 針自費約 <strong>NT$ 27,000 元</strong>（約 1.35 萬／支）。<br>
-          &bull; 半年 13 次原價 48.6 萬元，<strong>衛采原廠半年專案優免降至約 NT$ 405,000 元</strong>（作為第一階段實測預算）。<br>
-          &bull; 第一期 1.5 年（18 個月）療程預估總純藥費約 <strong>NT$ 120 萬至 150 萬元</strong>。</td>
-    </tr>
-    <tr>
-      <td><strong>為何最適合媽媽</strong></td>
-      <td>媽媽為 &epsilon;3/&epsilon;3 最安全體質（水腫率僅約 5.4%），但伴隨 Fazekas 2 分中度白質病變，樂意保的溫和清理特性最能保護脆弱微血管。</td>
+      <td><strong>18 個月後彈性銜接</strong></td>
+      <td>完全停藥後游離毒素仍會緩慢回升；滿 1 至 1.5 年時，視抽血數據與預算跟劉醫師決議轉為<strong>「每 4 週一次維持劑量」</strong>，或採「停藥定期抽血監控、回升超標再補強」。</td>
     </tr>
   </table>
 
-  <!-- 第三單元：終生排除 PET 與長期監控 -->
-  <div class="section-title">三、長期監控、不重複做 PET 與「18 個月後維持 vs 停藥」策略</div>
-  <div class="strategy-box">
-    <strong>1. 終生排除重複自費 PET（每次省 7 萬元），改以「血液 p-tau217 ＋ 生活功能」雙指標驗收：</strong><br>
-    &bull; 第一期已取得 Centiloid 66.9 分終身確診依據；後續於<strong>施打滿 1 年或 1.5 年時自費抽血驗 p-tau217（約 8,000 元，現省 62,000 元）</strong>，確認數值是否從基準點 1.030 顯著降至安全區（&lt; 0.40 pg/mL），並同步對照日常生活退化速度。<br>
-    &bull; 省下的 7 萬元直接轉投入藥費或日照與復能資源，實質效益遠高於重複拍影像。<br><br>
-    <strong>2. 18 個月滿療程後之務實考量（維持劑量 vs 停藥監控）：</strong><br>
-    &bull; 斑塊歸零後重新堆積約需 3 到 5 年，但最新研究指出<strong>完全停藥後游離毒素仍會緩慢回升、退化速度將逐步回到自然軌跡</strong>；國際新趨勢（如美國 FDA 核准）傾向滿 18 個月後轉為<strong>「每 4 週一次維持劑量」</strong>以鎖住長期延緩差距。<br>
-    &bull; <strong>彈性應變</strong>：滿 1 年至 1.5 年時，依 `p-tau217` 檢驗結果、媽媽認知狀態與家庭財務，再與劉醫師決議要轉「每月維持劑量」，或採「停藥定期抽血追蹤、回升突破 0.63 pg/mL 時再補強施打」。
-  </div>
-
-  <!-- 第四單元：日照中心雙軌連動 -->
-  <div class="section-title dual-title">四、日照中心長期刺激：與標靶新藥等重的「治本」第二條腿</div>
-  <div class="highlight-box" style="border-color: #6ee7b7;">
-    <div class="box-title" style="color: #065f46;">為何日照活動不能流於形式？家屬把關 3 大原則</div>
-    <div>
-      1. <strong>結構化社交與認知刺激勝過在家獨處</strong>：大型臨床試驗（如 U.S. POINTER）證實，有專業人員與同儕帶領的固定活動，護腦效果遠優於在家口頭提醒。<br>
-      2. <strong>防踩雷核心（針對媽媽淡漠不主動的特質）</strong>：挑選日照時須優先關注<strong>小規模（20 至 30 人）</strong>或<strong>明確依認知程度分組</strong>的機構，確保現場有能正常聊天的輕度同溫層，且老師會主動邀請安靜長輩動手，避免被晾在角落發呆。<br>
-      3. <strong>羅東 6 間口袋名單獨立追蹤</strong>：目前已彙整<strong>瑪利亞日照（家旁邊／20 人）、聖母 7 樓樂智（30 人純失智）、聖母 1 樓樂活（30 人混合）、老福泰（22 人）、老康泰（40 人）、老吉泰（48 人）</strong>完整比較與訪查表，請點選頁首綠色按鈕「羅東 6 間日照中心評估總表」共同討論與記錄進度。
-    </div>
-  </div>
-
-  <!-- 第五單元：就醫與行動日程 -->
-  <div class="section-title">五、家屬近期關鍵行動與問診清單</div>
+  <!-- 第五單元：最新進度與近期門診日程 -->
+  <div class="section-title dual-title">五、近期關鍵行動進度與門診決策日程（同步更新至 12/02）</div>
   <table>
     <tr>
-      <th style="width: 24%;">日期與時間</th>
-      <th style="width: 30%;">地點／窗口</th>
-      <th style="width: 46%;">行動重點與家屬必問清單</th>
+      <th style="width: 23%;">日期與時間</th>
+      <th style="width: 29%;">地點／負責窗口</th>
+      <th style="width: 48%;">最新執行重點與家屬配合事項</th>
     </tr>
     <tr>
-      <td><strong>2026/12/01 起<br>（本週立刻啟動）</strong></td>
-      <td>1966 長照專線 ＋<br>羅東 6 間日照中心</td>
-      <td>&bull; <strong>13:30 至 14:00 優先致電瑪利亞日照（03-951-2060 蕭小姐）</strong>預約參觀評估卡位候補。<br>&bull; 同步聯繫聖母樂智／樂活及老康泰系列主任，安排上午活動時段實地訪查。</td>
+      <td><strong>2026/12/03 (四)<br>09:00 ～ 13:00</strong></td>
+      <td><strong>北成天主堂銀髮健康中心</strong><br>（聖母＆鎮公所合辦／周先生）</td>
+      <td><strong>🌟 爸媽雙人首日試上！（就在家旁、不強迫午睡、有書法與戶外課）</strong><br>
+          &bull; 12/02 已排除刺激不足之瑪利亞日照，爸爸已親自至北成天主堂場勘。<br>
+          &bull; 🤫 <strong>全家保密默契</strong>：採次月轉帳，<strong>對爸媽統一稱「政府與聖母社會福利」，切勿提費用</strong>；<code>13:00</code> 周先生協助提醒準時赴博愛。</td>
     </tr>
     <tr>
       <td><strong>2026/12/03 (四)<br>13:30 準時報到</strong></td>
-      <td>羅東博愛 門診大樓 7 樓<br>心理檢查室（杜明哲醫師）</td>
-      <td><strong>施打前心理與智力衡鑑基準</strong><br>&bull; 確認精確智力基準線，並請醫師區分媽媽目前的「淡漠不主動」是否夾雜可治療的老年隱性憂鬱。</td>
+      <td>羅東博愛 門診大樓 7 樓<br>心理檢查室（杜明哲醫師開單）</td>
+      <td><strong>施打前完整心理與智力衡鑑基準</strong><br>
+          &bull; 建立神內標靶針劑治療前基準線，並請醫師協助區分媽媽目前的「淡漠不主動」是否夾雜可治療的老年隱性憂鬱。</td>
     </tr>
     <tr>
-      <td><strong>2026/12/09 (三)<br>13:30 開診 (004 號)</strong></td>
+      <td><strong>2026/12/09 (三)<br>13:30 開診 (004號)</strong></td>
       <td>羅東博愛 門診大樓 5 樓<br>522 診室（劉競雄醫師）</td>
-      <td><strong>🚨 重大決策會議（家屬親自出席）</strong><br>&bull; 敲定先打半年樂意保方案與安全 MRI 排程。<br>&bull; 確認 18 個月後「每月維持劑量 vs 停藥」選項，並同步檢視血壓（7 月曾多次 143 至 147）／血脂用藥以保護 Fazekas 2 分小血管。</td>
+      <td><strong>🚨 重大決策門診（家屬親自出席）</strong><br>
+          &bull; 綜合心理衡鑑報告，正式簽署「樂意保半年實測方案」與排定安全監測 MRI。<br>
+          &bull; 同步請醫師檢視媽媽血壓（曾起伏至 143 至 147）與血脂用藥以保護小血管，並維持愛憶欣穩定服用。</td>
     </tr>
   </table>
 
-  <div class="footer">羅東家事務 醫療與照護決策專案 ｜ 發布帳號：s9511878 ｜ 最後更新：2026年12月01日</div>
+  <div class="footer">羅東家事務 醫療與照護決策專案 ｜ 發布帳號：s9511878 ｜ 最後更新：2026年12月02日</div>
 
 </div>
 
