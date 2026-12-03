@@ -106,6 +106,11 @@
     background: #f5f3ff;
     border-left-color: #7c3aed;
   }
+  .section-title.amber {
+    color: #92400e;
+    background: #fffbeb;
+    border-left-color: #d97706;
+  }
   .section-title.cost {
     color: #1e40af;
     background: #eff6ff;
@@ -123,8 +128,13 @@
   }
   .featured-card.laojitai {
     border-color: #0284c7;
-    background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 45%);
+    background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 38%);
     box-shadow: 0 6px 18px rgba(2, 132, 199, 0.10);
+  }
+  .featured-card.lezhi {
+    border-color: #d97706;
+    background: linear-gradient(180deg, #fffbeb 0%, #ffffff 45%);
+    box-shadow: 0 6px 18px rgba(217, 119, 6, 0.10);
   }
   .featured-badge {
     display: inline-block;
@@ -136,27 +146,27 @@
     border-radius: 999px;
     margin-bottom: 10px;
   }
-  .featured-badge.blue {
-    background: #0284c7;
-  }
+  .featured-badge.blue { background: #0284c7; }
+  .featured-badge.amber { background: #d97706; }
+
   .featured-title {
     font-size: 22px;
     font-weight: 800;
     color: #064e3b;
     margin: 0 0 6px 0;
   }
-  .featured-card.laojitai .featured-title {
-    color: #0c4a6e;
-  }
+  .featured-card.laojitai .featured-title { color: #0c4a6e; }
+  .featured-card.lezhi .featured-title { color: #78350f; }
+
   .featured-sub {
     font-size: 15.5px;
     color: #047857;
     font-weight: 600;
     margin-bottom: 12px;
   }
-  .featured-card.laojitai .featured-sub {
-    color: #0369a1;
-  }
+  .featured-card.laojitai .featured-sub { color: #0369a1; }
+  .featured-card.lezhi .featured-sub { color: #b45309; }
+
   .featured-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -171,17 +181,48 @@
     font-size: 16px;
     line-height: 1.65;
   }
-  .featured-card.laojitai .featured-box {
-    border-color: #bae6fd;
-  }
+  .featured-card.laojitai .featured-box { border-color: #bae6fd; }
+  .featured-card.lezhi .featured-box { border-color: #fde68a; }
+
   .featured-box strong.head {
     display: block;
     color: #065f46;
     font-size: 17px;
     margin-bottom: 6px;
   }
-  .featured-card.laojitai .featured-box strong.head {
-    color: #075985;
+  .featured-card.laojitai .featured-box strong.head { color: #075985; }
+  .featured-card.lezhi .featured-box strong.head { color: #92400e; }
+
+  /* 實景照片雙欄展示 */
+  .photo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .photo-card {
+    background: #ffffff;
+    border: 1.5px solid #bae6fd;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .photo-card a {
+    display: block;
+    text-decoration: none;
+  }
+  .photo-card img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    display: block;
+  }
+  .photo-caption {
+    padding: 9px 12px;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #0c4a6e;
+    background: #f0f9ff;
+    text-align: center;
   }
 
   /* 爸爸心理適應與排課方案卡 */
@@ -217,18 +258,10 @@
     padding-bottom: 6px;
   }
 
-  .row-active td {
-    background: #fef9c3 !important;
-    font-weight: 700;
-  }
-  .row-star td {
-    background: #dcfce7 !important;
-    font-weight: 700;
-  }
-  .row-blue td {
-    background: #e0f2fe !important;
-    font-weight: 700;
-  }
+  .row-star td { background: #dcfce7 !important; font-weight: 700; }
+  .row-blue td { background: #e0f2fe !important; font-weight: 700; }
+  .row-amber td { background: #fef3c7 !important; font-weight: 700; }
+
   .center-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
@@ -243,10 +276,6 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
-  }
-  .center-card.priority {
-    border-color: #0d9488;
-    background: #fcfefd;
   }
   .center-card.visited-low {
     border-color: #cbd5e1;
@@ -281,7 +310,6 @@
     font-weight: 700;
   }
   .tag-small { background: #dcfce7; color: #166534; }
-  .tag-pure { background: #dbeafe; color: #1e40af; }
   .tag-mixed { background: #f1f5f9; color: #334155; }
   .tag-near { background: #ccfbf1; color: #115e59; }
   .tag-large { background: #fee2e2; color: #991b1b; }
@@ -299,14 +327,6 @@
     color: #0369a1;
     font-weight: 700;
     text-decoration: none;
-  }
-  .story-line {
-    background: #f8fafc;
-    border-left: 3px solid #94a3b8;
-    padding: 7px 11px;
-    font-size: 15px;
-    color: #334155;
-    line-height: 1.55;
   }
   .pros-cons {
     font-size: 15.5px;
@@ -382,7 +402,8 @@
 
   @media (max-width: 720px) {
     .container { padding: 18px 14px; }
-    .center-grid, .featured-grid, .plan-grid { grid-template-columns: 1fr; }
+    .center-grid, .featured-grid, .plan-grid, .photo-grid { grid-template-columns: 1fr; }
+    .photo-card img { height: 240px; }
     .nav-btn { width: 100%; text-align: center; }
     table { font-size: 14px; }
   }
@@ -391,6 +412,7 @@
     .container { max-width: 100%; padding: 0; box-shadow: none; border: none; }
     .top-nav, .line-guide-modal { display: none !important; }
     .center-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .photo-card img { height: 170px; }
     .center-card, .featured-card, .plan-card, .plan-intro, table { page-break-inside: avoid; }
   }
 </style>
@@ -403,7 +425,7 @@
     <div class="line-guide-icon">🌐</div>
     <div class="line-guide-title">建議在外部瀏覽器中開啟</div>
     <div class="line-guide-steps">
-      為確保看到最新 12/03 小姑姑訪查「老吉泰日照」亮點與「一三五排課＋二四陪伴」方案：<br><br>
+      為確保看到最新 12/03 小姑姑訪查「老吉泰實景照」與「聖母7樓樂智排隊紀錄」：<br><br>
       <div><strong>1. 點擊右上角或右下角的</strong> <span class="highlight-badge">[ ⋮ ]</span> 或 <span class="highlight-badge">[ ⋯ ]</span></div>
       <div><strong>2. 點選</strong> <span class="highlight-text">「在預設瀏覽器中開啟」</span> 或 <span class="highlight-text">「以 Safari 開啟」</span></div>
     </div>
@@ -414,23 +436,25 @@
 <div class="container">
 
   <div class="top-nav">
-    <a href="mom-report.html?v=20261203a" class="nav-btn btn-back">📋 返回：媽媽阿茲海默標靶新藥雙軌評估報告</a>
+    <a href="mom-report.html?v=20261203b" class="nav-btn btn-back">📋 返回：媽媽阿茲海默標靶新藥雙軌評估報告</a>
     <button class="nav-btn btn-print" onclick="window.print()">🖨️ 列印／存成 PDF 供家人討論</button>
   </div>
 
   <div class="header">
     <h1>陳李美玉 女士 羅東 7 間日照與銀髮健康中心評估討論總表</h1>
-    <div class="subtitle">雙軌護腦專案（標靶新藥 ＋ 長期高互動日常刺激）｜ 持續維護版 v4 ｜ 更新日期：2026年12月03日</div>
+    <div class="subtitle">雙軌護腦專案（標靶新藥 ＋ 長期高互動日常刺激）｜ 持續維護版 v5（含實景照與排隊進度）｜ 更新日期：2026年12月03日</div>
     <div class="profile-banner">
       <strong>媽媽關鍵條件：</strong>78 歲、能自行走路自理、<strong>平時完全沒有睡午覺習慣</strong>；輕度阿茲海默失智（<code>CDR = 1.0</code>、<code>MMSE = 16</code>）、已核定長照 <code>CMS 第 3 級</code>（月額度 <code>15,460 元</code>）；住<strong>羅東公正路 317 巷附近</strong>。<br>
-      <strong>最新進展（12/03 更新）：</strong>除了家旁邊首日試上的<strong>「7. 北成天主堂銀髮健康中心」</strong>外，小姑姑於 12/03 實地參觀河濱路<strong>「6. 老吉泰日照中心」</strong>（獨棟透天、種花草、2 樓著色＋3 台練腳力腳踏車器材、同儕失能輕好互動），兩間並列目前最佳主力首選！同時新增<strong>「顧及爸爸心理適應（防抽離孤單）之每週 3 天排課方案」</strong>。
+      <strong>12/03 實地訪查定調（雙保險策略）：</strong><br>
+      1️⃣ <strong>立即可上（現有名額）</strong>：家旁邊<strong>「7. 北成天主堂銀髮中心」</strong>（12/03 首日試上）與河濱路獨棟透天<strong>「6. 老吉泰日照」</strong>（附 2 樓實景照）皆極優，可立即擇一啟動每週一、三、五上課！<br>
+      2️⃣ <strong>純失智候補卡位（已登記排隊！）</strong>：<strong>「2. 聖母醫院 7 樓樂智日照」</strong>護理師引導沉默長輩與分組設計極佳，目前額滿，小姑姑已先完成排隊登記，邊上課邊等候補最穩健！
     </div>
   </div>
 
-  <!-- 新增核心議題：顧及爸爸心理適應的排課與長照搭配方案 -->
+  <!-- 核心議題：顧及爸爸心理適應的排課與長照搭配方案 -->
   <div class="section-title care-plan">🤝 核心照護議題：顧及爸爸心理適應（防抽離孤單）之「一三五上課」兩大方案</div>
   <div class="plan-intro">
-    <strong>💡 家庭重要顧慮：</strong>媽媽需要去中心接受團體社交與運動刺激，但如果一週五天從早到下午都把媽媽從爸爸身邊抽離，<strong>反而擔心爸爸一個人在家太久難以適應、感到空虛失去重心</strong>。因此建議初期採<strong>「每週上 3 天（週一、三、五）」</strong>為黃金平衡，並可依兩間主力機構特性選擇以下兩種搭配：
+    <strong>💡 家庭重要顧慮：</strong>媽媽需要去中心接受團體社交與運動刺激，但如果一週五天從早到下午都把媽媽從爸爸身邊抽離，<strong>反而擔心爸爸一個人在家太久難以適應、感到空虛失去重心</strong>。因此建議初期採<strong>「每週上 3 天（週一、三、五）」</strong>為黃金平衡，可選擇以下兩種搭配：
   </div>
 
   <div class="plan-grid">
@@ -441,7 +465,7 @@
         &bull; <strong>核心優點</strong>：<strong>完全零抽離感！</strong>爸爸不會獨自看家，還能一起參與課程與社交。<br>
         &bull; <strong>機構適配度與費用</strong>：<br>
         &nbsp;&nbsp;🟢 <strong>選「7. 北成天主堂」直接可行</strong>：不限失能資格，爸媽皆可報名（一週 3 天、月約 13 天，兩人合計約 <code>4,160 元／月</code>），且週三可一起上書法課。<br>
-        &nbsp;&nbsp;🟡 <strong>選「6. 老吉泰日照」需先確認</strong>：特約日照原則收有 CMS 等級者，需先問機構是否開放健康配偶以「陪讀志工」或「自費名額」同行。
+        &nbsp;&nbsp;🟡 <strong>選「6. 老吉泰／2. 聖母樂智」需先確認</strong>：特約日照原則收有 CMS 等級者，需問機構是否開放健康配偶陪讀或自費共學。
       </div>
     </div>
     <div class="plan-card">
@@ -451,13 +475,13 @@
         &bull; <strong>核心優點</strong>：爸爸不會連續五天孤單（隔天媽媽就在家陪他），二四又有專業人員到宅帶活動分擔壓力。<br>
         &bull; <strong>媽媽長照額度（CMS 3級：15,460元／月）精算</strong>：<br>
         &nbsp;&nbsp;🟢 <strong>一三五去「北成天主堂」</strong>：不扣長照額度！<code>15,460 元</code> 可 <strong>100% 集中給二、四居家陪伴</strong>（每週排 4 小時居服，月自付 16% 僅約 <code>1,100 元</code>，額度超寬裕）。<br>
-        &nbsp;&nbsp;🟢 <strong>一三五去「老吉泰日照」</strong>：13 天日照扣 <code>10,920 元</code>（自付約 <code>1,747 元</code>）。若爸爸開車接送，剩 <code>4,540 元</code> 剛好夠排二、四各 1 至 1.5 小時居服！若搭交通車又想排滿居服，請 A 個管複評升 <strong>CMS 4 級（額度 18,580 元）</strong>即完全夠用。
+        &nbsp;&nbsp;🟢 <strong>一三五去「老吉泰／聖母樂智」</strong>：13 天日照扣 <code>10,920 元</code>（自付約 <code>1,747 元</code>）。爸爸開車送剩 <code>4,540 元</code> 剛好夠排二、四各 1 至 1.5 小時居服！若搭交通車又想排滿居服，請 A 個管複評升 <strong>CMS 4 級（額度 18,580 元）</strong>即完全夠用。
       </div>
     </div>
   </div>
 
-  <!-- 主力候選一：第 7 間 北成天主堂銀髮健康中心 -->
-  <div class="section-title star">🌟 主力首選 A（離家最近・可夫妻同行）：7. 北成天主堂銀髮健康中心</div>
+  <!-- 立即可上首選 A：第 7 間 北成天主堂銀髮健康中心 -->
+  <div class="section-title star">🌟 立即可上首選 A（離家最近・可夫妻同行）：7. 北成天主堂銀髮健康中心</div>
   <div class="featured-card">
     <div class="featured-badge">📍 就在家旁邊 ｜ 聖母醫院 ＆ 羅東鎮公所合辦 ｜ 12/02 爸爸場勘・12/03 首日試上</div>
     <h2 class="featured-title">7. 北成天主堂銀髮健康中心</h2>
@@ -482,16 +506,16 @@
       <div class="featured-box">
         <strong class="head">🍱 便當彈性 ＆ 12/03 首日試上觀察重點</strong>
         1. <strong>合作便當店「娜最幸福」</strong>：可依食量彈性調整<strong>「兩人共吃一份」或「一人訂一個」</strong>防浪費。<br>
-        2. <strong>走路即達免接送壓力</strong>：<code>12/02</code> 傍晚爸爸已主動走進去認路；觀察 <code>12/03</code> 首日試上後爸媽對課程與環境的喜歡程度。
+        2. <strong>走路即達免接送壓力</strong>：觀察 <code>12/03</code> 首日試上後爸媽對課程與環境的喜歡程度。
       </div>
     </div>
   </div>
 
-  <!-- 主力候選二：第 6 間 老吉泰日照中心（12/03 小姑姑訪查大好評！） -->
-  <div class="section-title" style="color:#075985; background:#f0f9ff; border-left-color:#0284c7;">🌿 主力首選 B（12/03 小姑姑實地參觀好評翻盤！）：6. 老吉泰日照中心</div>
+  <!-- 立即可上首選 B：第 6 間 老吉泰日照中心（含 2 張實景照！） -->
+  <div class="section-title" style="color:#075985; background:#f0f9ff; border-left-color:#0284c7;">🌿 立即可上首選 B（獨棟透天＋種花草＋腳踏車器材）：6. 老吉泰日照中心</div>
   <div class="featured-card laojitai">
-    <div class="featured-badge blue">🏡 獨棟透天＋種花草園藝＋2樓腳踏車器材 ｜ 12/03 小姑姑現場參觀推薦</div>
-    <h2 class="featured-title">6. 老吉泰日照中心 <span style="font-size:16px; font-weight:600; color:#475569;">（語音辨識常作：樂頤態）</span></h2>
+    <div class="featured-badge blue">🏡 獨棟透天＋1F種花草＋2樓著色與3台手足腳踏車 ｜ 12/03 小姑姑現場實拍推薦</div>
+    <h2 class="featured-title">6. 老吉泰日照中心 <span style="font-size:16px; font-weight:600; color:#475569;">（語音輸入常辨識為：樂頤態）</span></h2>
     <div class="featured-sub">
       地址：羅東鎮仁愛里河濱路 326 號 1 至 2 樓（原饗宴鐵板燒獨棟透天舊址） ｜ 核定規模：48 人（2022 新館）
     </div>
@@ -499,26 +523,72 @@
     <div class="contact-box" style="background:#ffffff; border-color:#7dd3fc;">
       <strong>聯絡電話：</strong><a href="tel:039651138">03-965-1138</a> ｜ <strong>集團統一窗口：</strong><a href="tel:0952911493">0952-911-493</a>（<strong>主任</strong>）<br>
       <strong>長照費用：</strong>媽媽 <code>CMS 第 3 級</code> 全日自付 <strong>134 元／天</strong>（已含午餐與點心，半日 67 元）。<br>
-      <strong>交通車補助：</strong>有交通車接送補助！小姑姑現場詢問印象一天來回兩趟約 <strong>50 至 60 元上下</strong>（註：依長照 <code>BD03</code> 一般戶 16% 公定自付精算單趟約 18 元、來回約 36 至 37 元，實際依機構核定里程收費為準）。
+      <strong>交通車補助：</strong>有交通車接送補助！小姑姑現場詢問印象一天來回兩趟約 <strong>50 至 60 元上下</strong>（註：依長照 <code>BD03</code> 一般戶 16% 公定自付精算單趟約 18 元、來回約 36 至 37 元，依機構核定里程收費為準）。
     </div>
 
     <div class="featured-grid">
       <div class="featured-box">
         <strong class="head">🌿 12/03 小姑姑現場參觀 3 大環境與同儕亮點</strong>
-        1. <strong>獨棟透天＋戶外園藝空間</strong>：1 樓周圍早上長輩可以去<strong>種花花草草、接觸自然植栽</strong>；不喜歡種花草的人則可在 <strong>2 樓安靜塗顏色（著色畫）</strong>，動靜分流極佳！<br>
-        2. <strong>2 樓配備運動復健器材</strong>：現場放有<strong>約 3 台練習腳力的腳踏車類運動器材</strong>，非常有助媽媽鍛鍊下肢防跌與保護腦部小血管。<br>
-        3. <strong>同儕失能等級較輕、互動熱絡</strong>：現場長輩走路行動與彼此交談互動都蠻多，氣氛活潑不沉悶（大幅優於瑪利亞）。
+        1. <strong>獨棟透天＋戶外園藝空間</strong>：1 樓周圍早上長輩可<strong>種花花草草、接觸自然植栽</strong>；不喜歡種花草者可在 <strong>2 樓明亮長桌塗顏色（著色畫）</strong>，動靜分流極佳！<br>
+        2. <strong>2 樓配備 3 台 <code>dkfitness</code> 手足復健腳踏車</strong>：面河濱路採光大窗，非常有助媽媽鍛鍊下肢防跌與保護腦部小血管。<br>
+        3. <strong>同儕失能等級較輕、互動熱絡</strong>：現場長輩走路行動與彼此交談互動都蠻多，氣氛活潑不沉悶。
       </div>
       <div class="featured-box">
         <strong class="head">🚗 唯一小缺點與接送／排課配套</strong>
-        1. <strong>距離公正路住家稍遠</strong>：河濱路無法直接步行抵達，需由<strong>爸爸開車接送</strong>，或<strong>申請搭乘日照補助交通車</strong>。<br>
-        2. <strong>後續確認小細節</strong>：若考慮讓媽媽去一三五，可再確認：(1) 目前週一三五是否有空位、(2) 中午不睡午覺是否可在 2 樓塗色或活動、(3) 若爸爸偶爾想留下來陪上課是否可行。
+        1. <strong>距離公正路住家稍遠</strong>：河濱路無法直接步行抵達，需由<strong>爸爸開車接送</strong>，或<strong>搭乘日照補助交通車</strong>。<br>
+        2. <strong>後續確認小細節</strong>：若決定讓媽媽去一三五，可確認週一三五空位、中午不睡午覺動線，以及爸爸偶爾陪課彈性。
+      </div>
+    </div>
+
+    <!-- 嵌入老吉泰 2 樓實景照 -->
+    <div class="photo-grid">
+      <div class="photo-card">
+        <a href="images/laojitai_2f_coloring.jpg?v=20261203b" target="_blank">
+          <img src="images/laojitai_2f_coloring.jpg?v=20261203b" alt="老吉泰日照2樓長輩圍坐著色互動實景">
+        </a>
+        <div class="photo-caption">📸 老吉泰 2 樓實景：長輩圍坐明亮長桌專注著色互動（點擊放大）</div>
+      </div>
+      <div class="photo-card">
+        <a href="images/laojitai_2f_bikes.jpg?v=20261203b" target="_blank">
+          <img src="images/laojitai_2f_bikes.jpg?v=20261203b" alt="老吉泰日照2樓3台手足復健腳踏車器材實景">
+        </a>
+        <div class="photo-caption">📸 老吉泰 2 樓實景：面河堤大窗 3 台 dkfitness 手足復健腳踏車（點擊放大）</div>
       </div>
     </div>
   </div>
 
-  <!-- 其餘 5 間日照中心比較與更新狀態 -->
-  <div class="section-title">🏫 其餘 5 間長照特約日照中心評估與狀態（對照備查）</div>
+  <!-- 純失智候補首選：第 2 間 聖母醫院 7 樓樂智日照（12/03 已訪查並登記排隊！） -->
+  <div class="section-title amber">🏅 純失智專責強棒候補（12/03 小姑姑已訪查並登記排隊！）：2. 聖母醫院 7 樓「樂智」日照</div>
+  <div class="featured-card lezhi">
+    <div class="featured-badge amber">🧠 純失智專區（照服比 1:6）｜ 目前額滿・已完成排隊候補登記（排到時間未定）</div>
+    <h2 class="featured-title">2. 聖母醫院 7 樓「樂智」日間照顧中心</h2>
+    <div class="featured-sub">
+      地址：羅東鎮中正南路 160 號（聖母馬仁光紀念大樓 7 樓） ｜ 核定規模：30 人（純失智專責）
+    </div>
+
+    <div class="contact-box" style="background:#ffffff; border-color:#fcd34d;">
+      <strong>聯絡電話：</strong><a href="tel:039544106">03-954-4106</a> 轉 <strong>8753、8754</strong>（<strong>陳依婷 護理師</strong>）<br>
+      <strong>長照費用：</strong>媽媽 <code>CMS 第 3 級</code> 全日自付 <strong>134 元／天</strong>（藥品代管費 300 元／月，免代管則免）。<br>
+      <strong>交通接駁車：</strong>使用<strong>聖母自有接駁車（類似 9 人巴／小巴團體接送）</strong>，一次順路接多位長輩（非計程車或復康巴士專車計價），因此<strong>交通費相對平價划算</strong>。
+    </div>
+
+    <div class="featured-grid">
+      <div class="featured-box">
+        <strong class="head">✅ 12/03 小姑姑現場參觀 3 大失智專業亮點</strong>
+        1. <strong>護理師主動引導「沉默長輩」連結</strong>：現場長輩失能不嚴重；針對較安靜沉默的長輩，<strong>護理師會主動帶共同話題、鼓勵開口建立人際連結</strong>，對失智症社交退縮有專門加強（極契合媽媽個性！）。<br>
+        2. <strong>中午不強迫睡覺休息</strong>：不睡午覺的長輩可以看電視，或由人員帶話題聊天互動。<br>
+        3. <strong>下午「依不同興趣分組活動」</strong>：非全體大鍋炒，可依長輩興趣分組參與。
+      </div>
+      <div class="featured-box">
+        <strong class="head">📌 排隊現況與「包水餃／烹飪課」實話查核</strong>
+        1. <strong>目前額滿需排隊（歸期未定）</strong>：小姑姑現場已先幫忙<strong>完成登記排隊卡位</strong>！建議現階段先上「北成天主堂」或「老吉泰」，未來排到時再評估是否轉入。<br>
+        2. <strong>宣傳照「包水餃」實況確認</strong>：詢問是否為常態活動，中心未正面保證頻率，僅說明<strong>「有安排一些烹飪課，具體依實際課表而定」</strong>（屬不定時主題課，非每日固定常態）。
+      </div>
+    </div>
+  </div>
+
+  <!-- 其餘 4 間日照中心比較與更新狀態 -->
+  <div class="section-title">🏫 其餘 4 間日照中心評估與狀態（已排除或後段備查）</div>
   <div class="center-grid">
 
     <!-- 1. 瑪利亞 (已實地看過) -->
@@ -536,34 +606,10 @@
         <strong>聯絡窗口：</strong><a href="tel:039512060">03-951-2060</a> 蕭小姐（13:30 至 14:00）
       </div>
       <div class="pros-cons">
-        <div class="pro"><strong>✅ 優點：</strong>就在家旁邊、環境整潔、安全看顧穩健。</div>
-        <div class="con"><strong>❌ 12/02 家人現場實看結論：</strong>長輩座位拉很開做簡單坐姿體操；約 <code>10:30</code> 即準備午餐、<code>12:00</code> 前準備就寢。<strong>偏純照護喘息、缺少人際互動與刺激，暫不列入優先。</strong></div>
+        <div class="pro"><strong>✅ 優點：</strong>就在家旁邊、環境整潔。</div>
+        <div class="con"><strong>❌ 12/02 家人現場實看結論：</strong>長輩座位拉很開做簡單坐姿體操；約 <code>10:30</code> 即準備午餐、<code>12:00</code> 前準備就寢。<strong>偏純照護喘息、缺少人際互動與刺激，已排除。</strong></div>
       </div>
-      <div class="status-bar" style="color:#991b1b;">📌 狀態：已實地訪查，刺激與互動量不足，暫排除</div>
-    </div>
-
-    <!-- 2. 聖母樂智 -->
-    <div class="center-card priority">
-      <div class="card-head">
-        <h3 class="card-name">2. 聖母醫院「樂智」日照</h3>
-        <div class="card-sub">馬仁光紀念大樓 7 樓 ｜ 中正南路 160 號</div>
-      </div>
-      <div class="tag-row">
-        <span class="tag tag-pure">🧠 純失智專責（照服比 1:6）</span>
-        <span class="tag tag-small">30 人</span>
-        <span class="tag tag-price">CMS 3級：134元/天</span>
-      </div>
-      <div class="contact-box">
-        <strong>聯絡窗口：</strong><a href="tel:039544106">03-9544106</a> 轉 <strong>8753、8754</strong>（<strong>陳依婷 護理師</strong>）
-      </div>
-      <div class="story-line">
-        設防焦慮環形走廊與空中花園；藥品代管費 300 元／月（不需代管則免）。
-      </div>
-      <div class="pros-cons">
-        <div class="pro"><strong>✅ 核心優勢：</strong>人力比最高（1:6），專收失智長輩，懂分工備餐與懷舊引導。</div>
-        <div class="con"><strong>⚠️ 待查盲點：</strong>易滿床需候補；列為純失智日照備案。</div>
-      </div>
-      <div class="status-bar">📌 狀態：純失智專責備案</div>
+      <div class="status-bar" style="color:#991b1b;">📌 狀態：已實地訪查，刺激與互動量不足，排除</div>
     </div>
 
     <!-- 3. 聖母樂活 -->
@@ -573,19 +619,18 @@
         <div class="card-sub">馬仁光紀念大樓 1 樓 ｜ 中正南路 160 號</div>
       </div>
       <div class="tag-row">
-        <span class="tag tag-mixed">1 樓・SNQ標章</span>
+        <span class="tag tag-mixed">1 樓・混合型</span>
         <span class="tag tag-small">30 人</span>
-        <span class="tag tag-mixed">混合型</span>
         <span class="tag tag-price">CMS 3級：134元/天</span>
       </div>
       <div class="contact-box">
         <strong>聯絡窗口：</strong><a href="tel:039544106">03-9544106</a> 分機 <strong>8121</strong>（<strong>蔡美玲 護理長</strong>）
       </div>
       <div class="pros-cons">
-        <div class="pro"><strong>✅ 優點：</strong>1 樓空間開放，強調自立支援零約束。</div>
-        <div class="con"><strong>⚠️ 盲點：</strong>屬失能混合型全日日照，列為備用名單。</div>
+        <div class="pro"><strong>✅ 優點：</strong>1 樓空間開放，強調自立支援。</div>
+        <div class="con"><strong>⚠️ 比較：</strong>聖母體系已優先登記 7 樓純失智「樂智」排隊，1 樓混合型列後段備用。</div>
       </div>
-      <div class="status-bar">📌 狀態：備用名單</div>
+      <div class="status-bar">📌 狀態：後段備用</div>
     </div>
 
     <!-- 4. 老福泰 -->
@@ -596,18 +641,16 @@
       </div>
       <div class="tag-row">
         <span class="tag tag-near">📍 離公正路近</span>
-        <span class="tag tag-small">22 人（小規模）</span>
+        <span class="tag tag-small">22 人</span>
         <span class="tag tag-mixed">混合型</span>
-        <span class="tag tag-price">CMS 3級：134元/天</span>
       </div>
       <div class="contact-box">
         <strong>統一聯絡窗口：</strong><a href="tel:0952911493">0952-911-493</a>（<strong>主任</strong>）
       </div>
       <div class="pros-cons">
-        <div class="pro"><strong>✅ 優點：</strong>離家近，22 人小規模較單純。</div>
-        <div class="con"><strong>⚠️ 比較：</strong>位於大樓 4 樓無獨棟庭院種花草空間（同集團優先選 6. 老吉泰）。</div>
+        <div class="con"><strong>⚠️ 比較：</strong>大樓 4 樓無獨棟庭院種花草空間，同集團優先選「6. 老吉泰」。</div>
       </div>
-      <div class="status-bar">📌 狀態：備用名單</div>
+      <div class="status-bar">📌 狀態：後段備用</div>
     </div>
 
     <!-- 5. 老康泰 -->
@@ -620,22 +663,20 @@
         <span class="tag tag-near">📍 離公正路近</span>
         <span class="tag tag-large">40 人</span>
         <span class="tag tag-mixed">混合型</span>
-        <span class="tag tag-price">CMS 3級：134元/天</span>
       </div>
       <div class="contact-box">
         <strong>統一聯絡窗口：</strong><a href="tel:0952911493">0952-911-493</a>（<strong>主任</strong>）｜ 03-9560956
       </div>
       <div class="pros-cons">
-        <div class="pro"><strong>✅ 優點：</strong>離家近、1 樓進出方便。</div>
-        <div class="con"><strong>⚠️ 比較：</strong>商業大樓空間（同集團獨棟花草環境以 6. 老吉泰更勝出）。</div>
+        <div class="con"><strong>⚠️ 比較：</strong>商業大樓空間，同集團獨棟花草與腳踏車環境以「6. 老吉泰」更勝出。</div>
       </div>
-      <div class="status-bar">📌 狀態：備用名單</div>
+      <div class="status-bar">📌 狀態：後段備用</div>
     </div>
 
   </div>
 
   <!-- 費用對照表 -->
-  <div class="section-title cost">💰 費用與長照額度對照表：北成天主堂 vs 老吉泰（長照一般戶 16%）</div>
+  <div class="section-title cost">💰 費用與長照額度對照表：北成天主堂 vs 老吉泰／聖母樂智（一般戶 16%）</div>
   <table>
     <tr>
       <th style="width: 26%;">方案／長照等級</th>
@@ -650,16 +691,16 @@
       <td>含便當自付 60 元；<strong>15,460 元長照額度可 100% 全留給二、四居家服務陪伴！</strong></td>
     </tr>
     <tr class="row-blue">
-      <td>🌿 6. 老吉泰日照（CMS 3 級）</td>
-      <td>15,460 元／月</td>
+      <td>🌿 6. 老吉泰 ／ 🏅 2. 聖母樂智</td>
+      <td>15,460 元／月<br><span style="color:#475569; font-size:13px;">(媽媽目前 CMS 3級)</span></td>
       <td><strong>134 元／天</strong>（半日 67 元）</td>
-      <td>一三五共 13 天扣額度 10,920 元；爸爸開車送剩 4,540 元可排二四居服（搭交通車來回約 36～60 元）。</td>
+      <td>一三五共 13 天扣額度 10,920 元；爸爸接送剩 4,540 元可排二四居服（搭交通車／小巴平價）。</td>
     </tr>
     <tr>
       <td>進階彈性：複評升 CMS 第 4 級</td>
       <td>18,580 元／月</td>
       <td><strong>147 元／天</strong>（半日 73 元）</td>
-      <td>多出 3,120 元／月額度；若選老吉泰搭交通車又想排滿二四居家陪伴，可請 A 個管申請複評升 4 級。</td>
+      <td>多出 3,120 元／月額度；若搭日照交通車又想排滿二四居家陪伴，請 A 個管複評升 4 級即完全夠用。</td>
     </tr>
   </table>
 
@@ -667,56 +708,56 @@
   <div class="section-title">📝 家人實地訪查紀錄與共同評分表（持續維護區）</div>
   <table>
     <tr>
-      <th style="width: 22%;">機構名稱</th>
+      <th style="width: 21%;">機構名稱</th>
       <th style="width: 14%;">訪查／試上日期</th>
-      <th style="width: 14%;">每日費用</th>
-      <th style="width: 16%;">空間與午休彈性</th>
-      <th style="width: 15%;">互動與運動器材</th>
-      <th style="width: 19%;">實況紀錄與比較重點</th>
+      <th style="width: 15%;">名額與費用</th>
+      <th style="width: 16%;">午休彈性</th>
+      <th style="width: 16%;">互動與特色亮點</th>
+      <th style="width: 18%;">實況總評與下一步</th>
     </tr>
     <tr class="row-star">
       <td><strong>7. 北成天主堂銀髮中心</strong></td>
       <td>2026/12/03 首日試上</td>
-      <td>約 160 元/天<br><span style="color:#065f46; font-size:13.5px;">(月結轉帳)</span></td>
+      <td>🟢 有名額<br><span style="color:#065f46; font-size:13px;">約 160 元/天 (月結)</span></td>
       <td><strong>極佳（獨立午休區＋練字塗色）</strong></td>
       <td><strong>高（週三書法＋戶外踏青）</strong></td>
-      <td>離家最近走路到、可夫妻同行；對爸媽稱社福保密費用</td>
+      <td>離家最近走路到、可夫妻同行；對爸媽稱社福保密</td>
     </tr>
     <tr class="row-blue">
       <td><strong>6. 老吉泰日照 (河濱路)</strong></td>
       <td><strong>2026/12/03 小姑姑訪查</strong></td>
-      <td>134 元/天<br><span style="color:#075985; font-size:13.5px;">(交通車約36～60元)</span></td>
-      <td><strong>佳（獨棟透天 1～2F，2F 塗色）</strong></td>
+      <td>🟢 可洽排程<br><span style="color:#075985; font-size:13px;">134 元/天＋交通補助</span></td>
+      <td><strong>佳（獨棟 1～2F，2F 塗色）</strong></td>
       <td><strong>極佳（1F 種花草＋2F 三台腳踏車）</strong></td>
-      <td>同儕失能較輕、可走動交談多！唯一小缺點離家稍遠需接送</td>
+      <td>同儕失能輕互動佳（附實景照）！離家稍遠需接送</td>
+    </tr>
+    <tr class="row-amber">
+      <td><strong>2. 聖母樂智 7F (純失智)</strong></td>
+      <td><strong>2026/12/03 小姑姑訪查</strong></td>
+      <td>🟡 <strong>額滿・已登記排隊</strong><br><span style="color:#92400e; font-size:13px;">134 元/天＋自有小巴</span></td>
+      <td><strong>佳（不強迫睡，看電視聊天）</strong></td>
+      <td><strong>極佳（護理師引導沉默者＋分組）</strong></td>
+      <td>純失智專業最高、小巴接駁平價；邊上別間邊等候補！</td>
     </tr>
     <tr>
       <td><strong>1. 瑪利亞日照 (20人)</strong></td>
       <td>2026/12/02</td>
-      <td>134 元/天</td>
+      <td>🔴 額滿｜134 元/天</td>
       <td>低（12:00 前就寢）</td>
       <td>偏低（坐很開做操）</td>
-      <td>10:30 備餐、偏純照護缺刺激，暫排除</td>
-    </tr>
-    <tr>
-      <td><strong>2. 聖母樂智 7F (30人)</strong></td>
-      <td>待定</td>
-      <td>134 元/天</td>
-      <td>待確認</td>
-      <td>待確認</td>
-      <td>純失智 1:6 備案</td>
+      <td>10:30 備餐、偏純照護缺刺激，已排除</td>
     </tr>
     <tr>
       <td><strong>3～5. 樂活／老福泰／老康泰</strong></td>
-      <td>待定</td>
-      <td>134 元/天</td>
-      <td>待確認</td>
-      <td>待確認</td>
-      <td>列為後續備用名單</td>
+      <td>未訪查</td>
+      <td>備查｜134 元/天</td>
+      <td>—</td>
+      <td>—</td>
+      <td>同體系已有更優首選，暫免奔波</td>
     </tr>
   </table>
 
-  <div class="footer">羅東家事務 日照與銀髮中心評估維護專案 ｜ 發布帳號：s9511878 ｜ 最後更新：2026年12月03日 (v4)</div>
+  <div class="footer">羅東家事務 日照與銀髮中心評估維護專案 ｜ 發布帳號：s9511878 ｜ 最後更新：2026年12月03日 (v5)</div>
 
 </div>
 
